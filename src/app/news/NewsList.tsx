@@ -18,7 +18,7 @@ export default function NewsList({ articles }: { articles: any[] }) {
 
     return (
         <div className="min-h-screen flex flex-col bg-slate-50 font-sans text-slate-800">
-            <main className="flex-grow pt-12 pb-20 max-w-7xl mx-auto px-4 w-full">
+            <main className="flex-grow pt-24 pb-20 max-w-7xl mx-auto px-4 w-full">
                 <header className="mb-16 animate-fade-in">
                     <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">{t.title}</h1>
                     <p className="text-slate-400 font-medium text-lg">{t.sub}</p>

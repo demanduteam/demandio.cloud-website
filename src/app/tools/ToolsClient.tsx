@@ -15,7 +15,7 @@ export default function ToolsApp() {
     const t = toolContent[lang];
 
     const renderChoiceSection = () => (
-        <div className="min-h-screen bg-slate-50 py-12 px-4 sm:px-6 lg:px-8 font-sans flex items-center justify-center">
+        <div className="min-h-screen bg-slate-50 pt-24 pb-12 px-4 sm:px-6 lg:px-8 font-sans flex items-center justify-center">
             <div className="max-w-4xl w-full">
                 <div className="text-center mb-12">
                     <h2 className="text-4xl font-extrabold text-blue-900 mb-2">{t.choice.title}</h2>
