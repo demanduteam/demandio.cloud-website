@@ -1,0 +1,1717 @@
+Objects are not valid as a React child (found: 
+). If you meant to render a collection of children, use an array instead.
+React.Children.only expected to receive a single React element child.
+The argument must be a React element, but you passed 
+forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported
+https://react.dev/errors/
+Minified React error #
+ for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+^[:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD][:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD\\-.0-9\\u00B7\\u0300-\\u036F\\u203F-\\u2040]*$
++t.charCodeAt(0).toString(16)+
+?e.type=y:e.removeAttribute(
+||e.value!=t)&&(e.value=
+),t!=null?eo(e,y,Ct(t)):a!=null?eo(e,y,Ct(a)):i!=null&&e.removeAttribute(
+),c==null&&h!=null&&(e.defaultChecked=!!h),c!=null&&(e.checked=c&&typeof c!=
+),x!=null&&typeof x!=
++Ct(x):e.removeAttribute(
+&&(e.type=h),t!=null||a!=null){if(!(h!==
+||t!=null)){Wl(e);return}a=a!=null?
++Ct(t):a,x||t===e.value||(e.value=t),e.defaultValue=t}i=i??c,i=typeof i!=
+&&!!i,e.checked=x?e.checked:!!i,e.defaultChecked=!!i,y!=null&&typeof y!=
+&&Wr(e.ownerDocument)===e||e.defaultValue===
++a[c]]=!0;for(a=0;a<e.length;a++)c=t.hasOwnProperty(
++e[a].value),e[a].selected!==c&&(e[a].selected=c),c&&i&&(e[a].defaultSelected=!0)}else{for(a=
++Ct(t),t!==e.value&&(e.value=t),a==null)){e.defaultValue!==t&&(e.defaultValue=t);return}e.defaultValue=a!=null?
+),t=a}a=Ct(t),e.defaultValue=a,i=e.textContent,i===a&&i!==
+)===0;a==null||typeof a==
+:i?e.setProperty(t,a):typeof a!=
+||a===0||S0.has(t)?t===
+)throw Error(l(62));if(e=e.style,a!=null){for(var i in a)!a.hasOwnProperty(i)||t!=null&&t.hasOwnProperty(i)||(i.indexOf(
+)===0?e.setProperty(i,
+)===-1)return!1;switch(e){case
+:return!1;default:return!0}}var j0=new Map([[
+:if(Fl(e,a.value,a.defaultValue,a.defaultValue,a.checked,a.defaultChecked,a.type,a.name),t=a.name,a.type===
+&&t!=null){for(a=e;a.parentNode;)a=a.parentNode;for(a=a.querySelectorAll('input[name=
+]'),t=0;t<a.length;t++){var i=a[t];if(i!==e&&i.form===e.form){var c=i[ut]||null;if(!c)throw Error(l(90));Fl(i,c.value,c.defaultValue,c.defaultValue,c.checked,c.defaultChecked,c.type,c.name)}}for(t=0;t<a.length;t++)i=a[t],i.form===e.form&&fd(i)}break e;case
+:gd(e,a.value,a.defaultValue);break e;case
+:(i=!i.disabled)||(e=e.type,i=!(e===
+)),e=!i;break e;default:e=!1}if(e)return null;if(a&&typeof a!=
+)throw Error(l(231,t,typeof a));return a}var dn=!(typeof window>
+||typeof window.document>
+||typeof window.document.createElement>
+),ro=!1;if(dn)try{var Us={};Object.defineProperty(Us,
+,Us,Us),window.removeEventListener(
+in e?e.movementX:(e!==Ls&&(Ls&&e.type===
+in e?e.clipboardData:window.clipboardData}}),D0=dt(O0),M0=v({},ua,{data:0}),jd=dt(M0),U0={Esc:
+)return t}return e.type===
+:String.fromCharCode(e)):e.type===
+in e?-e.wheelDelta:0},deltaZ:0,deltaMode:0}),I0=dt(Y0),J0=v({},ua,{newState:0,oldState:0}),X0=dt(J0),Q0=[9,13,27,32],ho=dn&&
+in window,Bs=null;dn&&
+in document&&(Bs=document.documentMode);var Z0=dn&&
+in window&&!Bs,Nd=dn&&(!ho||Bs&&8<Bs&&11>=Bs),kd=
+:return Q0.indexOf(t.keyCode)!==-1;case
+:return t.keyCode!==229;case
+:return t.which!==32?null:(Td=!0,kd);case
+||!ho&&Ad(e,t)?(e=_d(),ei=io=Un=null,Ha=!1,e):null;switch(e){case
+:if(!(t.ctrlKey||t.altKey||t.metaKey)||t.ctrlKey&&t.altKey){if(t.char&&1<t.char.length)return t.char;if(t.which)return String.fromCharCode(t.which)}return null;case
+:return Nd&&t.locale!==
+?null:t.data;default:return null}}var ey={color:!0,date:!0,datetime:!0,
+),0<t.length&&(a=new ai(
+)return t}var Md=!1;if(dn){var fo;if(dn){var mo=
+in document;if(!mo){var Ud=document.createElement(
+),mo=typeof Ud.oninput==
+?(zd(),Hs=t,$s=a,Hs.attachEvent(
+||e===null||typeof t!=
+||e.contentEditable===
+in i&&go(i)?i={start:i.selectionStart,end:i.selectionEnd}:(i=(i.ownerDocument&&i.ownerDocument.defaultView||window).getSelection(),i={anchorNode:i.anchorNode,anchorOffset:i.anchorOffset,focusNode:i.focusNode,focusOffset:i.focusOffset}),Vs&&qs(Vs,i)||(Vs=i,i=Ii(po,
+),0<i.length&&(t=new ai(
++t,a}var qa={animationend:da(
+),animationiteration:da(
+),transitionstart:da(
+),transitioncancel:da(
+)},bo={},Gd={};dn&&(Gd=document.createElement(
+in window||(delete qa.animationend.animation,delete qa.animationiteration.animation,delete qa.animationstart.animation),
+&&typeof window.ErrorEvent==
+){var t=new window.ErrorEvent(
+,{bubbles:!0,cancelable:!0,message:typeof e==
+&&e!==null&&typeof e.message==
+?String(e.message):String(e),error:e});if(!window.dispatchEvent(t))return}else if(typeof process==
+&&typeof process.emit==
+)wo(e)&&(y=1);else if(typeof e==
+)y=pb(e,a,W.current)?26:e===
+?27:5;else e:switch(e){case me:return e=wt(31,a,t,c),e.elementType=me,e.lanes=h,e;case j:return ma(a.children,c,h,t);case D:y=8,c|=24;break;case C:return e=wt(12,a,t,c|2),e.elementType=C,e.lanes=h,e;case P:return e=wt(13,a,t,c),e.elementType=P,e.lanes=h,e;case K:return e=wt(19,a,t,c),e.elementType=K,e.lanes=h,e;default:if(typeof e==
+&&e!==null)switch(e.$$typeof){case A:y=10;break e;case k:y=9;break e;case V:y=11;break e;case X:y=14;break e;case ke:y=16,i=null;break e}y=29,a=Error(l(130,e===null?
+&&e!==null){var a=Wd.get(e);return a!==void 0?a:(t={value:e,source:t,stack:Zu(t)},Wd.set(e,t),t)}return{value:e,source:t,stack:Zu(t)}}var Pa=[],Ka=0,di=null,Gs=0,Ut=[],zt=0,zn=null,Ft=1,en=
+:for(a=0;a<hr.length;a++)de(hr[a],t);break;case
+,t),md(t,i.value,i.defaultValue,i.checked,i.defaultChecked,i.type,i.name,!0);break;case
+,t),pd(t,i.value,i.defaultValue,i.children)}a=i.children,typeof a!=
++a||i.suppressHydrationWarning===!0||vm(t.textContent,a)?(i.popover!=null&&(de(
+,t)),i.onScroll!=null&&de(
+,t),i.onScrollEnd!=null&&de(
+&&t!==null&&typeof t.then==
+:throw e=t.reason,uh(e),e;default:if(typeof t.status==
+)t.then(un,un);else{if(e=Ae,e!==null&&100<e.shellSuspendCounter)throw Error(l(482));e=t,e.status=
+,c.reason=i}})}switch(t.status){case
++Object.keys(t).join(
++E,R.mode,M),E.return=R,E;if(typeof E==
+&&E!==null){switch(E.$$typeof){case S:return M=ui(E.type,E.key,E.props,null,R.mode,M),Js(M,E),M.return=R,M;case T:return E=jo(E,R.mode,M),E.return=R,E;case ke:return E=va(E),q(R,E,M)}if(Ve(E)||De(E))return E=ma(E,R.mode,M,null),E.return=R,E;if(typeof E.then==
+)return te!==null?null:x(R,E,
+&&M!==null){switch(M.$$typeof){case S:return M.key===te?w(R,E,M,$):null;case T:return M.key===te?U(R,E,M,$):null;case ke:return M=va(M),z(R,E,M,$)}if(Ve(M)||De(M))return te!==null?null:B(R,E,M,$,null);if(typeof M.then==
+)return R=R.get(M)||null,x(E,R,
+&&$!==null){switch($.$$typeof){case S:return R=R.get($.key===null?M:$.key)||null,w(E,R,$,te);case T:return R=R.get($.key===null?M:$.key)||null,U(E,R,$,te);case ke:return $=va($),L(R,E,M,$,te)}if(Ve($)||De($))return R=R.get(M)||null,B(E,R,$,te,null);if(typeof $.then==
+&&M!==null&&M.type===j&&M.key===null&&(M=M.props.children),typeof M==
+&&M!==null){switch(M.$$typeof){case S:e:{for(var te=M.key;E!==null;){if(E.key===te){if(te=M.type,te===j){if(E.tag===7){a(R,E.sibling),$=c(E,M.props.children),$.return=R,R=$;break e}}else if(E.elementType===te||typeof te==
+&&te!==null&&te.$$typeof===ke&&va(te)===E.type){a(R,E.sibling),$=c(E,M.props),Js($,M),$.return=R,R=$;break e}a(R,E);break}else t(R,E);E=E.sibling}M.type===j?($=ma(M.props.children,R.mode,$,M.key),$.return=R,R=$):($=ui(M.type,M.key,M.props,null,R.mode,$),Js($,M),$.return=R,R=$)}return y(R);case T:e:{for(te=M.key;E!==null;){if(E.key===te)if(E.tag===4&&E.stateNode.containerInfo===M.containerInfo&&E.stateNode.implementation===M.implementation){a(R,E.sibling),$=c(E,M.children||[]),$.return=R,R=$;break e}else{a(R,E);break}else t(R,E);E=E.sibling}$=jo(M,R.mode,$),$.return=R,R=$}return y(R);case ke:return M=va(M),Ne(R,E,M,$)}if(Ve(M))return Q(R,E,M,$);if(De(M)){if(te=De(M),typeof te!=
+)throw Error(l(150));return M=te.call(M),ae(R,E,M,$)}if(typeof M.then==
+)return Ne(R,E,yi(M),$);if(M.$$typeof===A)return Ne(R,E,fi(R,M),$);bi(R,M)}return typeof M==
+){q=Q.call(Ne,q,z);break e}q=Q;break e;case 3:Q.flags=Q.flags&-65537|128;case 0:if(Q=ae.payload,z=typeof Q==
+||t.memoizedProps.revealOrder===
+?c:null}if(c){Ce=Ht(c.nextSibling),i=c.data===
+&&t.componentWillReceiveProps(a,i),typeof t.UNSAFE_componentWillReceiveProps==
+in t){a={};for(var i in t)i!==
+&&(Jn===null?Jn=new Set([this]):Jn.add(this));var x=i.stack;this.componentDidCatch(i.value,{componentStack:x!==null?x:
+){if(t=a.alternate,t!==null&&Ia(t,a,c,!0),a=St.current,a!==null){switch(a.tag){case 31:case 13:return Bt===null?qi():a.alternate===null&&Le===0&&(Le=3),a.flags&=-257,a.flags|=65536,a.lanes=c,i===pi?a.flags|=16384:(t=a.updateQueue,t===null?a.updateQueue=new Set([i]):t.add(i),Dc(e,i,c)),!1;case 22:return a.flags|=65536,i===pi?a.flags|=16384:(t=a.updateQueue,t===null?(t={transitions:null,markerInstances:null,retryQueue:new Set([i])},a.updateQueue=t):(a=t.retryQueue,a===null?t.retryQueue=new Set([i]):a.add(i)),Dc(e,i,c)),!1}throw Error(l(435,a.tag))}return Dc(e,i,c),qi(),!1}if(pe)return t=St.current,t!==null?((t.flags&65536)===0&&(t.flags|=256),t.flags|=65536,t.lanes=c,i!==ko&&(e=Error(l(422),{cause:i}),Ps(Mt(e,a)))):(i!==ko&&(t=Error(l(423),{cause:i}),Ps(Mt(t,a))),e=e.current.alternate,e.flags|=65536,c&=-c,e.lanes|=c,i=Mt(i,a),c=oc(e.stateNode,i,c),Bo(e,c),Le!==4&&(Le=2)),!1;var h=Error(l(520),{cause:i});if(h=Mt(h,a),cr===null?cr=[h]:cr.push(h),Le!==4&&(Le=2),t===null)return!0;i=Mt(i,a),a=t;do{switch(a.tag){case 3:return a.flags|=65536,e=c&-c,a.lanes|=e,e=oc(a.stateNode,i,e),Bo(a,e),!1;case 1:if(t=a.type,h=a.stateNode,(a.flags&128)===0&&(typeof t.getDerivedStateFromError==
+||h!==null&&typeof h.componentDidCatch==
+in i){var y={};for(var x in i)x!==
+)return e=Ri(t,i),t.lanes=536870912,nr(null,e);if(Vo(t),(e=Ce)?(e=km(e,Lt),e=e!==null&&e.data===
+&&y!==null&&(h=tt(y)),h=new a(i,h),t.memoizedState=h.state!==null&&h.state!==void 0?h.state:null,h.updater=lc,t.stateNode=h,h._reactInternals=t,h=t.stateNode,h.props=i,h.state=t.memoizedState,h.refs={},zo(t),y=a.contextType,h.context=typeof y==
+&&y!==null?tt(y):Ga,h.state=t.memoizedState,y=a.getDerivedStateFromProps,typeof y==
+&&(ic(t,a,y,i),h.state=t.memoizedState),typeof a.getDerivedStateFromProps==
+||typeof h.getSnapshotBeforeUpdate==
+||typeof h.UNSAFE_componentWillMount!=
+&&typeof h.componentWillMount!=
+||(y=h.state,typeof h.componentWillMount==
+&&h.componentWillMount(),typeof h.UNSAFE_componentWillMount==
+&&h.UNSAFE_componentWillMount(),y!==h.state&&lc.enqueueReplaceState(h,h.state,null),Zs(t,i,h,c),Qs(),h.state=t.memoizedState),typeof h.componentDidMount==
+&&(t.flags|=4194308),i=!0}else if(e===null){h=t.stateNode;var x=t.memoizedProps,w=Sa(a,x);h.props=w;var U=h.context,B=a.contextType;y=Ga,typeof B==
+&&B!==null&&(y=tt(B));var q=a.getDerivedStateFromProps;B=typeof q==
+,x=t.pendingProps!==x,B||typeof h.UNSAFE_componentWillReceiveProps!=
+&&typeof h.componentWillReceiveProps!=
+||(x||U!==y)&&nf(t,h,i,y),$n=!1;var z=t.memoizedState;h.state=z,Zs(t,i,h,c),Qs(),U=t.memoizedState,x||z!==U||$n?(typeof q==
+&&(ic(t,a,q,i),U=t.memoizedState),(w=$n||tf(t,a,w,i,z,U,y))?(B||typeof h.UNSAFE_componentWillMount!=
+||(typeof h.componentWillMount==
+&&h.UNSAFE_componentWillMount()),typeof h.componentDidMount==
+&&(t.flags|=4194308)):(typeof h.componentDidMount==
+&&(t.flags|=4194308),t.memoizedProps=i,t.memoizedState=U),h.props=i,h.state=U,h.context=y,i=w):(typeof h.componentDidMount==
+&&(t.flags|=4194308),i=!1)}else{h=t.stateNode,Lo(e,t),y=t.memoizedProps,B=Sa(a,y),h.props=B,q=t.pendingProps,z=h.context,U=a.contextType,w=Ga,typeof U==
+&&U!==null&&(w=tt(U)),x=a.getDerivedStateFromProps,(U=typeof x==
+)||typeof h.UNSAFE_componentWillReceiveProps!=
+||(y!==q||z!==w)&&nf(t,h,i,w),$n=!1,z=t.memoizedState,h.state=z,Zs(t,i,h,c),Qs();var L=t.memoizedState;y!==q||z!==L||$n||e!==null&&e.dependencies!==null&&hi(e.dependencies)?(typeof x==
+&&(ic(t,a,x,i),L=t.memoizedState),(B=$n||tf(t,a,B,i,z,L,w)||e!==null&&e.dependencies!==null&&hi(e.dependencies))?(U||typeof h.UNSAFE_componentWillUpdate!=
+&&typeof h.componentWillUpdate!=
+||(typeof h.componentWillUpdate==
+&&h.componentWillUpdate(i,L,w),typeof h.UNSAFE_componentWillUpdate==
+&&h.UNSAFE_componentWillUpdate(i,L,w)),typeof h.componentDidUpdate==
+&&(t.flags|=4),typeof h.getSnapshotBeforeUpdate==
+&&(t.flags|=1024)):(typeof h.componentDidUpdate!=
+||y===e.memoizedProps&&z===e.memoizedState||(t.flags|=4),typeof h.getSnapshotBeforeUpdate!=
+||y===e.memoizedProps&&z===e.memoizedState||(t.flags|=1024),t.memoizedProps=i,t.memoizedState=L),h.props=i,h.state=L,h.context=w,i=B):(typeof h.componentDidUpdate!=
+||y===e.memoizedProps&&z===e.memoizedState||(t.flags|=1024),i=!1)}return h=i,Ci(e,t),i=(t.flags&128)!==0,h||i?(h=t.stateNode,a=i&&typeof a.getDerivedStateFromError!=
+?e:null,e!==null&&(t.memoizedState={dehydrated:e,treeContext:zn!==null?{id:Ft,overflow:en}:null,retryLane:536870912,hydrationErrors:null},a=Zd(e),a.return=t,t.child=a,et=t,Ce=null)):e=null,e===null)throw Bn(t);return Xc(e)?t.lanes=32:t.lanes=536870912,null}var x=i.children;return i=i.fallback,c?(Pn(),c=t.mode,x=Oi({mode:
+,children:x},c),i=ma(i,c,a,null),x.return=t,i.return=t,x.sibling=i,t.child=x,i=t.child,i.memoizedState=hc(a),i.childLanes=fc(e,y,a),t.memoizedState=dc,nr(null,i)):(Gn(t),mc(t,x))}var w=e.memoizedState;if(w!==null&&(x=w.dehydrated,x!==null)){if(h)t.flags&256?(Gn(t),t.flags&=-257,t=gc(e,t,a)):t.memoizedState!==null?(Pn(),t.child=e.child,t.flags|=128,t=null):(Pn(),x=i.fallback,c=t.mode,i=Oi({mode:
+,children:i.children},c),x=ma(x,c,a,null),x.flags|=2,i.return=t,x.return=t,i.sibling=x,t.child=i,_a(t,e.child,null,a),i=t.child,i.memoizedState=hc(a),i.childLanes=fc(e,y,a),t.memoizedState=dc,t=nr(null,i));else if(Gn(t),Xc(x)){if(y=x.nextSibling&&x.nextSibling.dataset,y)var U=y.dgst;y=U,i=Error(l(419)),i.stack=
+,i.digest=y,Ps({value:i,source:null,stack:null}),t=gc(e,t,a)}else if(Ke||Ia(e,t,a,!1),y=(a&e.childLanes)!==0,Ke||y){if(y=Ae,y!==null&&(i=sd(y,a),i!==0&&i!==w.retryLane))throw w.retryLane=i,fa(e,i),pt(y,e,i),cc;Jc(x)||qi(),t=gc(e,t,a)}else Jc(x)?(t.flags|=192,t.child=e.child,t=null):(e=w.treeContext,Ce=Ht(x.nextSibling),et=t,pe=!0,Ln=null,Lt=!1,e!==null&&eh(t,e),t=mc(t,i.children),t.flags|=4096);return t}return c?(Pn(),x=i.fallback,c=t.mode,w=e.child,U=w.sibling,i=hn(w,{mode:
+,children:i.children}),i.subtreeFlags=w.subtreeFlags&65011712,U!==null?x=hn(U,x):(x=ma(x,c,a,null),x.flags|=2),x.return=t,i.return=t,i.sibling=x,t.child=i,nr(null,i),i=t.child,x=e.child.memoizedState,x===null?x=hc(a):(c=x.cachePool,c!==null?(w=Ge._currentValue,c=c.parent!==w?{parent:w,pool:w}:c):c=ih(),x={baseLanes:x.baseLanes|a,cachePool:c}),i.memoizedState=x,i.childLanes=fc(e,y,a),t.memoizedState=dc,nr(e.child,i)):(Gn(t),a=e.child,e=a.sibling,a=hn(a,{mode:
+:for(a=t.child,c=null;a!==null;)e=a.alternate,e!==null&&xi(e)===null&&(c=a),a=a.sibling;a=c,a===null?(c=t.child,t.child=null):(c=a.sibling,a.sibling=null),pc(t,!1,c,a,h,i);break;case
+:for(a=null,c=t.child,t.child=null;c!==null;){if(e=c.alternate,e!==null&&xi(e)===null){t.child=c;break}e=c.sibling,c.sibling=a,a=c,c=e}pc(t,!0,a,null,h,i);break;case
+)wo(e)?(i=Sa(e,i),t.tag=1,t=yf(null,t,e,i,a)):(t.tag=0,t=uc(null,t,e,i,a));else{if(e!=null){var c=e.$$typeof;if(c===V){t.tag=11,t=uf(null,t,e,i,a);break e}else if(c===X){t.tag=14,t=df(null,t,e,i,a);break e}}throw t=lt(e)||e,Error(l(306,t,
+))}}return t;case 0:return uc(e,t,t.type,t.pendingProps,a);case 1:return i=t.type,c=Sa(i,t.pendingProps),yf(e,t,i,c,a);case 3:e:{if(ot(t,t.stateNode.containerInfo),e===null)throw Error(l(387));i=t.pendingProps;var h=t.memoizedState;c=h.element,Lo(e,t),Zs(t,i,null,a);var y=t.memoizedState;if(i=y.cache,Hn(t,Ge,i),i!==h.cache&&Co(t,[Ge],a,!0),Qs(),i=y.element,h.isDehydrated)if(h={element:i,isDehydrated:!1,cache:y.cache},t.updateQueue.baseState=h,t.memoizedState=h,t.flags&256){t=bf(e,t,i,a);break e}else if(i!==c){c=Mt(Error(l(424)),t),Ps(c),t=bf(e,t,i,a);break e}else{switch(e=t.stateNode.containerInfo,e.nodeType){case 9:e=e.body;break;default:e=e.nodeName===
+:t=e.tail;for(var a=null;t!==null;)t.alternate!==null&&(a=t),t=t.sibling;a===null?e.tail=null:a.sibling=null;break;case
+,c);break;case 2:h=y.createElementNS(
+,c);break;default:switch(c){case
+:h=y.createElementNS(
+,h=h.removeChild(h.firstChild);break;case
+,{is:i.is}):y.createElement(
+),i.multiple?h.multiple=!0:i.size&&(h.size=i.size);break;default:h=typeof i.is==
+?y.createElement(c,{is:i.is}):y.createElement(c)}}h[Fe]=t,h[ut]=i;e:for(y=t.child;y!==null;){if(y.tag===5||y.tag===6)h.appendChild(y.stateNode);else if(y.tag!==4&&y.tag!==27&&y.child!==null){y.child.return=y,y=y.child;continue}if(y===t)break e;for(;y.sibling===null;){if(y.return===null||y.return===t)break e;y=y.return}y.sibling.return=y.return,y=y.sibling}t.stateNode=h;e:switch(at(h,c,i),c){case
+:i=!!i.autoFocus;break e;case
+:i=!0;break e;default:i=!1}i&&vn(t)}}return Oe(t),bc(t,t.type,e===null?null:e.memoizedProps,t.pendingProps,a),null;case 6:if(e&&t.stateNode!=null)e.memoizedProps!==i&&vn(t);else{if(typeof i!=
+&&t.stateNode===null)throw Error(l(166));if(e=ce.current,Ya(t)){if(e=t.stateNode,a=t.memoizedProps,i=null,c=et,c!==null)switch(c.tag){case 27:case 5:i=c.memoizedProps}e[Fe]=t,e=!!(e.nodeValue===a||i!==null&&i.suppressHydrationWarning===!0||vm(e.nodeValue,a)),e||Bn(t,!0)}else e=Ji(e).createTextNode(i),e[Fe]=t,t.stateNode=e}return Oe(t),null;case 31:if(a=t.memoizedState,e===null||e.memoizedState!==null){if(i=Ya(t),a!==null){if(e===null){if(!i)throw Error(l(318));if(e=t.memoizedState,e=e!==null?e.dehydrated:null,!e)throw Error(l(557));e[Fe]=t}else ga(),(t.flags&128)===0&&(t.memoizedState=null),t.flags|=4;Oe(t),e=!1}else a=To(),e!==null&&e.memoizedState!==null&&(e.memoizedState.hydrationErrors=a),e=!0;if(!e)return t.flags&256?(jt(t),t):(jt(t),null);if((t.flags&128)!==0)throw Error(l(558))}return Oe(t),null;case 13:if(i=t.memoizedState,e===null||e.memoizedState!==null&&e.memoizedState.dehydrated!==null){if(c=Ya(t),i!==null&&i.dehydrated!==null){if(e===null){if(!c)throw Error(l(318));if(c=t.memoizedState,c=c!==null?c.dehydrated:null,!c)throw Error(l(317));c[Fe]=t}else ga(),(t.flags&128)===0&&(t.memoizedState=null),t.flags|=4;Oe(t),c=!1}else c=To(),e!==null&&e.memoizedState!==null&&(e.memoizedState.hydrationErrors=c),c=!0;if(!c)return t.flags&256?(jt(t),t):(jt(t),null)}return jt(t),(t.flags&128)!==0?(t.lanes=a,t):(a=i!==null,e=e!==null&&e.memoizedState!==null,a&&(i=t.child,c=null,i.alternate!==null&&i.alternate.memoizedState!==null&&i.alternate.memoizedState.cachePool!==null&&(c=i.alternate.memoizedState.cachePool.pool),h=null,i.memoizedState!==null&&i.memoizedState.cachePool!==null&&(h=i.memoizedState.cachePool.pool),h!==c&&(i.flags|=2048)),a!==e&&a&&(t.child.flags|=8192),Di(t,t.updateQueue),Oe(t),null);case 4:return He(),e===null&&$c(t.stateNode.containerInfo),Oe(t),null;case 10:return gn(t.type),Oe(t),null;case 19:if(G($e),i=t.memoizedState,i===null)return Oe(t),null;if(c=(t.flags&128)!==0,h=i.rendering,h===null)if(c)ar(i,!1);else{if(Le!==0||e!==null&&(e.flags&128)!==0)for(e=t.child;e!==null;){if(h=xi(e),h!==null){for(t.flags|=128,ar(i,!1),e=h.updateQueue,t.updateQueue=e,Di(t,e),t.subtreeFlags=0,e=a,a=t.child;a!==null;)Qd(a,e),a=a.sibling;return J($e,$e.current&1|2),pe&&fn(t,i.treeForkCount),t.child}e=e.sibling}i.tail!==null&&bt()>Bi&&(t.flags|=128,c=!0,ar(i,!1),t.lanes=4194304)}else{if(!c)if(e=xi(h),e!==null){if(t.flags|=128,c=!0,e=e.updateQueue,t.updateQueue=e,Di(t,e),ar(i,!0),i.tail===null&&i.tailMode===
+)try{i()}catch(c){we(e,t,c)}finally{e.refCleanup=null,e=e.alternate,e!=null&&(e.refCleanup=null)}else if(typeof a==
+:a.autoFocus&&i.focus();break e;case
+?a.ownerDocument.body:a).insertBefore(e,t):(t=a.nodeType===9?a.body:a.nodeName===
+in e)var a={start:e.selectionStart,end:e.selectionEnd};else e:{a=(a=e.ownerDocument)&&a.defaultView||window;var i=a.getSelection&&a.getSelection();if(i&&i.rangeCount!==0){a=i.anchorNode;var c=i.anchorOffset,h=i.focusNode;i=i.focusOffset;try{a.nodeType,h.nodeType}catch{a=null;break e}var y=0,x=-1,w=-1,U=0,B=0,q=e,z=null;t:for(;;){for(var L;q!==a||c!==0&&q.nodeType!==3||(x=y+c),q!==h||i!==0&&q.nodeType!==3||(w=y+i),q.nodeType===3&&(y+=q.nodeValue.length),(L=q.firstChild)!==null;)z=q,q=L;for(;;){if(q===e)break t;if(z===a&&++U===c&&(x=y),z===h&&++B===i&&(w=y),(L=q.nextSibling)!==null)break;q=z,z=q.parentNode}q=L}a=x===-1||w===-1?null:{start:x,end:w}}else a=null}a=a||{start:0,end:0}}else a=null;for(Pc={focusedElem:e,selectionRange:a},tl=!1,Ze=t;Ze!==null;)if(t=Ze,e=t.child,(t.subtreeFlags&1028)!==0&&e!==null)e.return=t,Ze=e;else for(;Ze!==null;){switch(t=Ze,h=t.alternate,e=t.flags,t.tag){case 0:if((e&4)!==0&&(e=t.updateQueue,e=e!==null?e.events:null,e!==null))for(a=0;a<e.length;a++)c=e[a],c.ref.impl=c.nextImpl;break;case 11:case 15:break;case 1:if((e&1024)!==0&&h!==null){e=void 0,a=t,c=h.memoizedProps,h=h.memoizedState,i=a.stateNode;try{var Q=Sa(a.type,c);e=i.getSnapshotBeforeUpdate(Q,h),i.__reactInternalSnapshotBeforeUpdate=e}catch(ae){we(a,a.return,ae)}}break;case 3:if((e&1024)!==0){if(e=t.stateNode.containerInfo,a=e.nodeType,a===9)Ic(e);else if(a===1)switch(e.nodeName){case
+:Ic(e);break;default:e.textContent=
+)try{vt.onCommitFiberUnmount(As,a)}catch{}switch(a.tag){case 26:Ye||tn(a,t),_n(e,t,a),a.memoizedState?a.memoizedState.count--:a.stateNode&&(a=a.stateNode,a.parentNode.removeChild(a));break;case 27:Ye||tn(a,t);var i=Me,c=ht;Wn(a.type)&&(Me=a.stateNode,ht=!1),_n(e,t,a),mr(a.stateNode),Me=i,ht=c;break;case 5:Ye||tn(a,t);case 6:if(i=Me,c=ht,Me=null,_n(e,t,a),Me=i,ht=c,Me!==null)if(ht)try{(Me.nodeType===9?Me.body:Me.nodeName===
+?Me.ownerDocument.body:Me).removeChild(a.stateNode)}catch(h){we(a,t,h)}else try{Me.removeChild(a.stateNode)}catch(h){we(a,t,h)}break;case 18:Me!==null&&(ht?(e=Me,Em(e.nodeType===9?e.body:e.nodeName===
+?e.ownerDocument.body:e,a.stateNode),fs(e)):Em(Me,a.stateNode));break;case 4:i=Me,c=ht,Me=a.stateNode.containerInfo,ht=!0,_n(e,t,a),Me=i,ht=c;break;case 0:case 11:case 14:case 15:Kn(2,a,t),Ye||Kn(4,a,t),_n(e,t,a);break;case 1:Ye||(tn(a,t),i=a.stateNode,typeof i.componentWillUnmount==
+:h=c.getElementsByTagName(
+)[0],(!h||h[Os]||h[Fe]||h.namespaceURI===
+))&&(h=c.createElement(i),c.head.insertBefore(h,c.querySelector(
+))),at(h,i,a),h[Fe]=e,Qe(h),i=h;break e;case
+));if(y){for(var x=0;x<y.length;x++)if(h=y[x],h.getAttribute(
+)===(a.href==null||a.href===
+?null:a.href)&&h.getAttribute(
+)===(a.rel==null?null:a.rel)&&h.getAttribute(
+)===(a.title==null?null:a.title)&&h.getAttribute(
+)===(a.crossOrigin==null?null:a.crossOrigin)){y.splice(x,1);break t}}h=c.createElement(i),at(h,i,a),c.head.appendChild(h);break;case
+,c).get(i+(a.content||
+))){for(x=0;x<y.length;x++)if(h=y[x],h.getAttribute(
+)===(a.content==null?null:
++a.content)&&h.getAttribute(
+)===(a.name==null?null:a.name)&&h.getAttribute(
+)===(a.property==null?null:a.property)&&h.getAttribute(
+)===(a.httpEquiv==null?null:a.httpEquiv)&&h.getAttribute(
+)===(a.charSet==null?null:a.charSet)){y.splice(x,1);break t}}h=c.createElement(i),at(h,i,a),c.head.appendChild(h);break;default:throw Error(l(468,i))}h[Fe]=e,Qe(h),i=h}e.stateNode=i}else Lm(c,e.type,e.stateNode);else e.stateNode=Um(c,i,e.memoizedProps);else h!==i?(h===null?a.stateNode!==null&&(a=a.stateNode,a.parentNode.removeChild(a)):h.count--,i===null?Lm(c,e.type,e.stateNode):Um(c,i,e.memoizedProps)):i===null&&e.stateNode!==null&&vc(e,e.memoizedProps,a.memoizedProps)}break;case 27:ft(t,e),mt(e),i&512&&(Ye||a===null||tn(a,a.return)),a!==null&&i&4&&vc(e,e.memoizedProps,a.memoizedProps);break;case 5:if(ft(t,e),mt(e),i&512&&(Ye||a===null||tn(a,a.return)),e.flags&32){c=e.stateNode;try{za(c,
+)}catch(Q){we(e,e.return,Q)}}i&4&&e.stateNode!=null&&(c=e.memoizedProps,vc(e,c,a!==null?a.memoizedProps:c)),i&1024&&(wc=!0);break;case 6:if(ft(t,e),mt(e),i&4){if(e.stateNode===null)throw Error(l(162));i=e.memoizedProps,a=e.stateNode;try{a.nodeValue=i}catch(Q){we(e,e.return,Q)}}break;case 3:if(Zi=null,c=Pt,Pt=Xi(t.containerInfo),ft(t,e),Pt=c,mt(e),i&4&&a!==null&&a.memoizedState.isDehydrated)try{fs(t.containerInfo)}catch(Q){we(e,e.return,Q)}wc&&(wc=!1,Lf(e));break;case 4:i=Pt,Pt=Xi(e.stateNode.containerInfo),ft(t,e),mt(e),Pt=i;break;case 12:ft(t,e),mt(e);break;case 31:ft(t,e),mt(e),i&4&&(i=e.updateQueue,i!==null&&(e.updateQueue=null,Ui(e,i)));break;case 13:ft(t,e),mt(e),e.child.flags&8192&&e.memoizedState!==null!=(a!==null&&a.memoizedState!==null)&&(Li=bt()),i&4&&(i=e.updateQueue,i!==null&&(e.updateQueue=null,Ui(e,i)));break;case 22:c=e.memoizedState!==null;var w=a!==null&&a.memoizedState!==null,U=xn,B=Ye;if(xn=U||c,Ye=B||w,ft(t,e),Ye=B,xn=U,mt(e),i&8192)e:for(t=e.stateNode,t._visibility=c?t._visibility&-2:t._visibility|1,c&&(a===null||w||xn||Ye||ja(e)),a=null,t=e;;){if(t.tag===5||t.tag===26){if(a===null){w=a=t;try{if(h=w.stateNode,c)y=h.style,typeof y.setProperty==
+;else{x=w.stateNode;var q=w.memoizedProps.style,z=q!=null&&q.hasOwnProperty(
+)?q.display:null;x.style.display=z==null||typeof z==
++z).trim()}}catch(Q){we(w,w.return,Q)}}}else if(t.tag===6){if(a===null){w=t;try{w.stateNode.nodeValue=c?
+&&x(y,t.alternate===null?
+in x)x.selectionStart=U,x.selectionEnd=Math.min(B,x.value.length);else{var q=x.ownerDocument||document,z=q&&q.defaultView||window;if(z.getSelection){var L=z.getSelection(),Q=x.textContent.length,ae=Math.min(w.start,Q),Ne=w.end===void 0?ae:Math.min(w.end,Q);!L.extend&&ae>Ne&&(y=Ne,Ne=ae,ae=y);var R=Hd(x,ae),E=Hd(x,Ne);if(R&&E&&(L.rangeCount!==1||L.anchorNode!==R.node||L.anchorOffset!==R.offset||L.focusNode!==E.node||L.focusOffset!==E.offset)){var M=q.createRange();M.setStart(R.node,R.offset),L.removeAllRanges(),ae>Ne?(L.addRange(M),L.extend(E.node,E.offset)):(M.setEnd(E.node,E.offset),L.addRange(M))}}}}for(q=[],L=x;L=L.parentNode;)L.nodeType===1&&q.push({element:L,left:L.scrollLeft,top:L.scrollTop});for(typeof x.focus==
+||typeof i.componentDidCatch==
+);return a.name=t.name,a.value=t.value,e.id&&a.setAttribute(
+&&a&&a.stateNode===c){var h=fm((c[ut]||null).action),y=i.submitter;y&&(t=(t=y[ut]||null)?fm(t.formAction):y.getAttribute(
+),t!==null&&(h=t,y=null));var x=new ai(
+&&(x.preventDefault(),w=y?mm(c,y):new FormData(c),nc(a,{pending:!0,data:w,method:c.method,action:h},h,w))},currentTarget:c}]})}}for(var Lc=0;Lc<vo.length;Lc++){var Bc=vo[Lc],Ky=Bc.toLowerCase(),Yy=Bc[0].toUpperCase()+Bc.slice(1);Gt(Ky,
+&&(Iy.has(a)||Hc(a,!1,e),Hc(a,!0,e))});var t=e.nodeType===9?e:e.ownerDocument;t===null||t[Yi]||(t[Yi]=!0,Hc(
+:if(ti(a)===0)break e;case
+:if(a.button===2)break e;case
+:L=G0;break;case Pd:case Kd:case Yd:L=C0;break;case Id:L=K0;break;case
+:L=X0}var ae=(t&4)!==0,Ne=!ae&&(e===
+:null:z;ae=[];for(var E=U,M;E!==null;){var $=E;if(M=$.stateNode,$=$.tag,$!==5&&$!==26&&$!==27||M===null||R===null||($=Ms(E,R),$!=null&&ae.push(fr(E,$,M))),Ne)break;E=E.return}0<ae.length&&(z=new L(z,Q,null,a,B),q.push({event:z,listeners:ae}))}}if((t&7)===0){e:{if(z=e===
+,z&&a!==no&&(Q=a.relatedTarget||a.fromElement)&&(Ca(Q)||Q[Ra]))break e;if((L||z)&&(z=B.window===B?B:(z=B.ownerDocument)?z.defaultView||z.parentWindow:window,L?(Q=a.relatedTarget||a.toElement,L=U,Q=Q?Ca(Q):null,Q!==null&&(Ne=u(Q),ae=Q.tag,Q!==Ne||ae!==5&&ae!==27&&ae!==6)&&(Q=null)):(L=null,Q=U),L!==Q)){if(ae=Sd,$=
+),Ne=L==null?z:Ds(L),M=Q==null?z:Ds(Q),z=new ae($,E+
+,L,a,B),z.target=Ne,z.relatedTarget=M,$=null,Ca(B)===U&&(ae=new ae(R,E+
+,Q,a,B),ae.target=M,ae.relatedTarget=Ne,$=ae),Ne=$,L&&Q)t:{for(ae=Jy,R=L,E=Q,M=0,$=R;$;$=ae($))M++;$=0;for(var te=E;te;te=ae(te))$++;for(;0<M-$;)R=ae(R),M--;for(;0<$-M;)E=ae(E),$--;for(;M--;){if(R===E||E!==null&&R===E.alternate){ae=R;break t}R=ae(R),E=ae(E)}ae=null}else ae=null;L!==null&&ym(q,z,L,ae,!1),Q!==null&&Ne!==null&&ym(q,Ne,Q,ae,!0)}}e:{if(z=U?Ds(U):window,L=z.nodeName&&z.nodeName.toLowerCase(),L===
+)var ye=Dd;else if(Cd(z))if(Md)ye=ry;else{ye=ay;var F=ny}else L=z.nodeName,!L||L.toLowerCase()!==
+?U&&to(U.elementType)&&(ye=Dd):ye=sy;if(ye&&(ye=ye(e,U))){Od(q,ye,a,B);break e}F&&F(e,z,U),e===
+&&U.memoizedProps.value!=null&&eo(z,
+,z.value)}switch(F=U?Ds(U):window,e){case
+:(Cd(F)||F.contentEditable===
+)&&($a=F,po=U,Vs=null);break;case
+:Vs=po=$a=null;break;case
+:yo=!1,Vd(q,a,B);break;case
+:Vd(q,a,B)}var oe;if(ho)e:{switch(e){case
+;break e}fe=void 0}else Ha?Ad(e,a)&&(fe=
+&&a.keyCode===229&&(fe=
+);fe&&(Nd&&a.locale!==
+&&Ha&&(oe=_d()):(Un=B,io=
+in Un?Un.value:Un.textContent,Ha=!0)),F=Ii(U,fe),0<F.length&&(fe=new jd(fe,e,null,a,B),q.push({event:fe,listeners:F}),oe?fe.data=oe:(oe=Rd(a),oe!==null&&(fe.data=oe)))),(oe=Z0?W0(e,a):F0(e,a))&&(fe=Ii(U,
+),0<fe.length&&(F=new jd(
++e).replace(Xy,`
+`).replace(Qy,
+||za(e,i):(typeof i==
+:Zr(e,a,i);break;case
+:bd(e,i,h);break;case
+)){e.removeAttribute(a);break}if(i==null||typeof i==
+){e.removeAttribute(a);break}i=Fr(
++i),e.setAttribute(a,i);break;case
+);break}else typeof h==
+,c.name,c,null),Ee(e,t,
+,c.formEncType,c,null),Ee(e,t,
+,c.formMethod,c,null),Ee(e,t,
+,c.formTarget,c,null)):(Ee(e,t,
+,c.encType,c,null),Ee(e,t,
+,c.method,c,null),Ee(e,t,
+,c.target,c,null)));if(i==null||typeof i==
+:i!=null&&(e.onclick=un);break;case
+:if(i!=null){if(typeof i!=
+in i))throw Error(l(61));if(a=i.__html,a!=null){if(c.children!=null)throw Error(l(60));e.innerHTML=a}}break;case
+:e.multiple=i&&typeof i!=
+:e.muted=i&&typeof i!=
+:if(i==null||typeof i==
++i),e.setAttributeNS(
++i):e.removeAttribute(a);break;case
+):e.removeAttribute(a);break;case
+:i===!0?e.setAttribute(a,
+):i!==!1&&i!=null&&typeof i!=
+?e.setAttribute(a,i):e.removeAttribute(a);break;case
+&&!isNaN(i)&&1<=i?e.setAttribute(a,i):e.removeAttribute(a);break;case
+||isNaN(i)?e.removeAttribute(a):e.setAttribute(a,i);break;case
+:break;default:(!(2<a.length)||a[0]!==
+:break;default:if(!cd.hasOwnProperty(a))e:{if(a[0]===
+),t=a.slice(2,c?a.length-7:void 0),h=e[ut]||null,h=h!=null?h[a]:null,typeof h==
+&&e.removeEventListener(t,h,c),typeof i==
+&&h!==null&&(a in e?e[a]=null:e.hasAttribute(a)&&e.removeAttribute(a)),e.addEventListener(t,i,c);break e}a in e?e[a]=i:i===!0?e.setAttribute(a,
+,e);var i=!1,c=!1,h;for(h in a)if(a.hasOwnProperty(h)){var y=a[h];if(y!=null)switch(h){case
+:throw Error(l(137,t));default:Ee(e,t,h,y,a,null)}}c&&Ee(e,t,
+,a.srcSet,a,null),i&&Ee(e,t,
+,a.src,a,null);return;case
+,e);var x=h=y=c=null,w=null,U=null;for(i in a)if(a.hasOwnProperty(i)){var B=a[i];if(B!=null)switch(i){case
+:if(B!=null)throw Error(l(137,t));break;default:Ee(e,t,i,B,a,null)}}md(e,h,x,w,U,y,c,!1);return;case
+,e),i=y=h=null;for(c in a)if(a.hasOwnProperty(c)&&(x=a[c],x!=null))switch(c){case
+:i=x;default:Ee(e,t,c,x,a,null)}t=h,a=y,e.multiple=!!i,t!=null?Ua(e,!!i,t,!1):a!=null&&Ua(e,!!i,a,!0);return;case
+,e),h=c=i=null;for(y in a)if(a.hasOwnProperty(y)&&(x=a[y],x!=null))switch(y){case
+:if(x!=null)throw Error(l(91));break;default:Ee(e,t,y,x,a,null)}pd(e,i,c,h);return;case
+:for(w in a)if(a.hasOwnProperty(w)&&(i=a[w],i!=null))switch(w){case
+:e.selected=i&&typeof i!=
+;break;default:Ee(e,t,w,i,a,null)}return;case
+:for(i=0;i<hr.length;i++)de(hr[i],e);break;case
+:for(U in a)if(a.hasOwnProperty(U)&&(i=a[U],i!=null))switch(U){case
+:var c=null,h=null,y=null,x=null,w=null,U=null,B=null;for(L in a){var q=a[L];if(a.hasOwnProperty(L)&&q!=null)switch(L){case
+:w=q;default:i.hasOwnProperty(L)||Ee(e,t,L,null,i,q)}}for(var z in i){var L=i[z];if(q=a[z],i.hasOwnProperty(z)&&(L!=null||q!=null))switch(z){case
+:if(L!=null)throw Error(l(137,t));break;default:L!==q&&Ee(e,t,z,L,i,q)}}Fl(e,y,x,w,U,B,h,c);return;case
+:L=y=x=z=null;for(h in a)if(w=a[h],a.hasOwnProperty(h)&&w!=null)switch(h){case
+:L=w;default:i.hasOwnProperty(h)||Ee(e,t,h,null,i,w)}for(c in i)if(h=i[c],w=a[c],i.hasOwnProperty(c)&&(h!=null||w!=null))switch(c){case
+:y=h;default:h!==w&&Ee(e,t,c,h,i,w)}t=x,a=y,i=L,z!=null?Ua(e,!!a,z,!1):!!i!=!!a&&(t!=null?Ua(e,!!a,t,!0):Ua(e,!!a,a?[]:
+:L=z=null;for(x in a)if(c=a[x],a.hasOwnProperty(x)&&c!=null&&!i.hasOwnProperty(x))switch(x){case
+:break;default:Ee(e,t,x,null,i,c)}for(y in i)if(c=i[y],h=a[y],i.hasOwnProperty(y)&&(c!=null||h!=null))switch(y){case
+:if(c!=null)throw Error(l(91));break;default:c!==h&&Ee(e,t,y,c,i,h)}gd(e,z,L);return;case
+:for(var Q in a)if(z=a[Q],a.hasOwnProperty(Q)&&z!=null&&!i.hasOwnProperty(Q))switch(Q){case
+:e.selected=!1;break;default:Ee(e,t,Q,null,i,z)}for(w in i)if(z=i[w],L=a[w],i.hasOwnProperty(w)&&z!==L&&(z!=null||L!=null))switch(w){case
+:e.selected=z&&typeof z!=
+;break;default:Ee(e,t,w,z,i,L)}return;case
+:for(var ae in a)z=a[ae],a.hasOwnProperty(ae)&&z!=null&&!i.hasOwnProperty(ae)&&Ee(e,t,ae,null,i,z);for(U in i)if(z=i[U],L=a[U],i.hasOwnProperty(U)&&z!==L&&(z!=null||L!=null))switch(U){case
+){for(var e=0,t=0,a=performance.getEntriesByType(
+),i=0;i<a.length;i++){var c=a[i],h=c.transferSize,y=c.initiatorType,x=c.duration;if(h&&x&&xm(y)){for(y=0,x=c.responseEnd,i+=1;i<a.length;i++){var w=a[i],U=w.startTime;if(U>x)break;var B=w.transferSize,q=w.initiatorType;B&&xm(q)&&(w=w.responseEnd,y+=B*(w<x?1:(x-U)/(w-U)))}if(--i,t+=8*(h+y)/(c.duration/1e3),e++,10<e)break}}if(0<e)return t/e/1e6}return navigator.connection&&(e=navigator.connection.downlink,typeof e==
+:return 2;default:return 0}return e===1&&t===
+||typeof t.children==
+||typeof t.dangerouslySetInnerHTML==
+?e===Yc?!1:(Yc=e,!0):(Yc=null,!1)}var Sm=typeof setTimeout==
+?setTimeout:void 0,eb=typeof clearTimeout==
+?clearTimeout:void 0,jm=typeof Promise==
+?Promise:void 0,tb=typeof queueMicrotask==
+?queueMicrotask:typeof jm<
+){if(i===0){e.removeChild(c),fs(t);return}i--}else if(a===
+)mr(e.ownerDocument.documentElement);else if(a===
+){a=e.ownerDocument.head,mr(a);for(var h=a.firstChild;h;){var y=h.nextSibling,x=h.nodeName;h[Os]||x===
+&&h.rel.toLowerCase()===
+||a.removeChild(h),h=y}}else a===
+):(a.style.display=a._stashedDisplay||
+)):a.nodeType===3&&(t?(a._stashedText=a.nodeValue,a.nodeValue=
+):a.nodeValue=a._stashedText||
+),i&&i.nodeType===8)if(a=i.data,a===
+){if(e===0)break;e--}else a!==
+:Ic(a),Zl(a);continue;case
+:if(a.rel.toLowerCase()===
+))break}else if(i){if(!e[Os])switch(t){case
+))break;return e;case
+:if(h=e.getAttribute(
+))break;if(h!==c.rel||e.getAttribute(
+)!==(c.href==null||c.href===
+?null:c.href)||e.getAttribute(
+)!==(c.crossOrigin==null?null:c.crossOrigin)||e.getAttribute(
+)!==(c.title==null?null:c.title))break;return e;case
+),(h!==(c.src==null?null:c.src)||e.getAttribute(
+)!==(c.type==null?null:c.type)||e.getAttribute(
+)!==(c.crossOrigin==null?null:c.crossOrigin))&&h&&e.hasAttribute(
+))break;return e;default:return e}}else if(t===
+){var h=c.name==null?null:
+)return null;for(;e.nodeType!==3;)if((e.nodeType!==1||e.nodeName!==
+&&e.ownerDocument.readyState!==
+)e._reactRetry=t;else if(e.data!==
+,i)};a.addEventListener(
+){if(t===0)return Ht(e.nextSibling);t--}else a!==
+){if(t===0)return e;t--}else a!==
+:if(e=t.documentElement,!e)throw Error(l(452));return e;case
+:if(e=t.head,!e)throw Error(l(453));return e;case
+?Ih(t):Nn.r(e)}var us=typeof document>
+&&t){var c=Ot(t);c='link[rel=
+]'),Cm.has(c)||(Cm.add(c),e={rel:e,crossOrigin:a,href:t},i.querySelector(c)===null&&(t=i.createElement(
+&&a&&a.imageSrcSet?(c+='[imagesrcset=
+]',typeof a.imageSizes==
+]';var h=c;switch(t){case
+:h=hs(e)}$t.has(h)||(e=v({rel:
+&&a&&a.imageSrcSet?void 0:e,as:t},a),$t.set(h,e),i.querySelector(c)!==null||t===
+&&i.querySelector(gr(h))||t===
+&&i.querySelector(pr(h))||(t=i.createElement(
+]',h=c;switch(i){case
+:h=hs(e)}if(!$t.has(h)&&(e=v({rel:
+,href:e},t),$t.set(h,e),a.querySelector(c)===null)){switch(i){case
+:if(a.querySelector(pr(h)))return}i=a.createElement(
+;var y=c.get(h);if(!y){var x={loading:0,preload:null};if(y=i.querySelector(gr(h)))x.loading=5;else{e=v({rel:
+:t},a),(a=$t.get(h))&&Zc(e,a);var w=y=i.createElement(
+,e),a.head.appendChild(h)),h={type:
+},t),(t=$t.get(c))&&Wc(e,t),h=a.createElement(
+:return typeof a.precedence==
+?(t=ds(a.href),a=Da(c).hoistableStyles,i=a.get(t),i||(i={type:
+,instance:null,count:0,state:null},a.set(t,i)),i):{type:
+,instance:null,count:0,state:null};case
+&&typeof a.precedence==
+){e=ds(a.href);var h=Da(c).hoistableStyles,y=h.get(e);if(y||(c=c.ownerDocument||c,y={type:
+,instance:null,count:0,state:{loading:0,preload:null}},h.set(e,y),(h=c.querySelector(gr(e)))&&!h._p&&(y.instance=h,y.state.loading=5),$t.has(e)||(a={rel:
+,href:a.href,crossOrigin:a.crossOrigin,integrity:a.integrity,media:a.media,hrefLang:a.hrefLang,referrerPolicy:a.referrerPolicy},$t.set(e,a),h||gb(c,e,a,y.state))),t&&i===null)throw Error(l(528,
+));return y}if(t&&i!==null)throw Error(l(529,
+:return t=a.async,a=a.src,typeof a==
+?(t=hs(a),a=Da(c).hoistableScripts,i=a.get(t),i||(i={type:
+)?i.loading=1:(t=e.createElement(
+),i.preload=t,t.addEventListener(
+:var i=e.querySelector('style[data-href~=
+]');if(i)return t.instance=i,Qe(i),i;var c=v({},a,{
+:a.precedence,href:null,precedence:null});return i=(e.ownerDocument||e).createElement(
+,c),Qi(i,a.precedence,e),t.instance=i;case
+:c=ds(a.href);var h=e.querySelector(gr(c));if(h)return t.state.loading|=4,t.instance=h,Qe(h),h;i=Mm(a),(c=$t.get(c))&&Zc(i,c),h=(e.ownerDocument||e).createElement(
+,i),t.state.loading|=4,Qi(h,a.precedence,e),t.instance=h;case
+:return h=hs(a.src),(c=e.querySelector(pr(h)))?(t.instance=c,Qe(c),c):(i=a,(c=$t.get(h))&&(i=v({},a),Wc(i,c)),e=e.ownerDocument||e,c=e.createElement(
+,i),e.head.appendChild(c),t.instance=c);case
+:return null;default:throw Error(l(443,t.type))}else t.type===
+){var y=h.getAttribute(t)||
+:if(typeof t.precedence!=
+||t.onLoad||t.onError)break;switch(t.rel){case
+:return e=t.disabled,typeof t.precedence==
+&&e==null;default:return!0}case
+:if(t.async&&typeof t.async!=
+&&!t.onLoad&&!t.onError&&t.src&&typeof t.src==
+||matchMedia(i.media).matches!==!1)&&(a.state.loading&4)===0){if(a.instance===null){var c=ds(i.href),h=t.querySelector(gr(c));if(h){t=h._p,t!==null&&typeof t==
+&&(e.count++,e=Wi.bind(e),t.then(e,e)),a.state.loading|=4,a.instance=h,Qe(h);return}h=t.ownerDocument||t,i=Mm(i),(c=$t.get(c))&&Zc(i,c),h=h.createElement(
+,i),a.instance=h}e.stylesheets===null&&(e.stylesheets=new Map),e.stylesheets.set(a,t),(t=a.state.preload)&&(a.state.loading&3)===0&&(e.count++,a=Wi.bind(e),t.addEventListener(
+,a),t.addEventListener(
+),h=0;h<c.length;h++){var y=c[h];(y.nodeName===
+)&&(a.set(y.dataset.precedence,y),i=y)}i&&a.set(null,i)}c=t.instance,y=c.getAttribute(
+),h=a.get(y)||i,h===i&&a.set(null,c),a.set(y,c),this.count++,i=Wi.bind(this),c.addEventListener(
+,i),c.addEventListener(
+:switch(o0()){case Wu:return 2;case Fu:return 8;case Kr:case c0:return 32;case ed:return 268435456;default:return 32}default:return 32}}var su=!1,Fn=null,ea=null,ta=null,br=new Map,vr=new Map,na=[],Sb=
+:br.delete(t.pointerId);break;case
+:return Fn=xr(Fn,e,t,a,i,c),!0;case
+:return ea=xr(ea,e,t,a,i,c),!0;case
+:return ta=xr(ta,e,t,a,i,c),!0;case
+:var h=c.pointerId;return br.set(h,xr(br.get(h)||null,e,t,a,i,c)),!0;case
+)y||Xm(a);else if(y){var x=null;if(h&&h.hasAttribute(
+)){if(c=h,y=h[ut]||null)x=y.formAction;else if(au(c)!==null)continue}else x=y.action;typeof x==
+})}}if(typeof navigation==
+){var i=!1,c=null;return navigation.addEventListener(
+,e),navigation.addEventListener(
+,t),navigation.addEventListener(
+,e),navigation.removeEventListener(
+,t),navigation.removeEventListener(
+)throw Error(l(527,Zm,
+?Error(l(188)):(e=Object.keys(e).join(
+),Error(l(268,e)));return e=g(t),e=e!==null?b(e):null,e=e===null?null:e.stateNode,e};var Nb={bundleType:0,version:
+,rendererPackageName:
+,currentDispatcherRef:H,reconcilerVersion:
+};if(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__<
+,h=af,y=sf,x=rf,w=null;return a!=null&&(a.unstable_strictMode===!0&&(i=!0),a.identifierPrefix!==void 0&&(c=a.identifierPrefix),a.onUncaughtError!==void 0&&(h=a.onUncaughtError),a.onCaughtError!==void 0&&(y=a.onCaughtError),a.onRecoverableError!==void 0&&(x=a.onRecoverableError),a.formState!==void 0&&(w=a.formState)),t=Hm(e,1,!0,t,a??null,i,c,w,h,y,x,Qm),t.context=$m(null),a=t.current,i=kt(),i=Jl(i),c=qn(i),c.callback=null,Vn(a,c,i),a=i,t.current.lanes=a,Cs(t,a),nn(t),e[Ra]=t.current,$c(e),new il(t)},wr.version=
+||typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE!=
+,{pathname:f,search:p,hash:m},o.state&&o.state.usr||null,o.state&&o.state.key||
+?s:s.pathname,search:
+);r>=0&&(n.hash=s.substring(r),s=s.substring(0,r));let l=s.indexOf(
+,m=null,g=b();g==null&&(g=0,f.replaceState({...f.state,idx:g},
+;let k=cg(D)?D:ju(j.location,D,C);g=b()+1;let A=ug(k,g),V=j.createHref(k.mask||k);try{f.pushState(A,
+,V)}catch(P){if(P instanceof DOMException&&P.name===
+;let k=cg(D)?D:ju(j.location,D,C);g=b();let A=ug(k,g),V=j.createHref(k.mask||k);f.replaceState(A,
+;s&&(l=s.location.origin!==
+?s.location.origin:s.location.href),Ue(l,
+?n:Cr(n);return o=o.replace(/ $/,
+?Es(n):n,f=Cn(u.pathname||
+,o=!1){let u=(f,p,m=o,g)=>{let b={relativePath:g===void 0?f.path||
+:g,caseSensitive:f.caseSensitive===!0,childrenIndex:p,route:f};if(b.relativePath.startsWith(
+)){if(!b.relativePath.startsWith(l)&&m)return;Ue(b.relativePath.startsWith(l),`Absolute route path 
+ is not valid. An absolute child route path must start with the combined path of all its parent routes.`),b.relativePath=b.relativePath.slice(l.length)}let v=Zt([l,b.relativePath]),_=r.concat(b);f.children&&f.children.length>0&&(Ue(f.index!==!0,`Index routes must not have child routes. Please remove all child routes from route path 
+.`),lp(f.children,n,_,v,m)),!(f.path==null&&!f.index)&&n.push({path:v,score:Wb(v,f.index),routesMeta:_.map((S,T)=>{let[j,D]=up(S.relativePath,S.caseSensitive,T===_.length-1);return{...S,matcher:j,compiledParams:D}})})};return s.forEach((f,p)=>{var m;if(f.path===
+||!((m=f.path)!=null&&m.includes(
+);if(n.length===0)return[];let[r,...l]=n,o=r.endsWith(
+);if(l.length===0)return o?[u,
+]:[u];let f=op(l.join(
+)),p=[];return p.push(...f.map(m=>m===
+))),o&&p.push(...f),p.map(m=>s.startsWith(
+),l=r.length;return r.some(dg)&&(l+=Zb),n&&(l+=Jb),r.filter(o=>!dg(o)).reduce((o,u)=>o+(Yb.test(u)?Ib:u===
+,f=[];for(let p=0;p<l.length;++p){let m=l[p],g=p===l.length-1,b=u===
+?n:n.slice(u.length)||
+,v={path:m.relativePath,caseSensitive:m.caseSensitive,end:g},_=m.matcher&&m.compiledParams?cp(v,b,m.matcher,m.compiledParams):wl(v,b),S=m.route;if(!_&&g&&r&&!l[l.length-1].route.index&&(_=wl({path:m.relativePath,caseSensitive:m.caseSensitive,end:!1},b)),!_)return null;Object.assign(o,_.params),f.push({params:o,pathname:Zt([u,_.pathname]),pathnameBase:sv(Zt([u,_.pathnameBase])),route:S}),_.pathnameBase!==
+),p=o.slice(1);return{params:l.reduce((g,{paramName:b,isOptional:v},_)=>{if(b===
+;f=u.slice(0,u.length-T.length).replace(/(.)\/+$/,
+)}const S=p[_];return v&&!S?g[b]=void 0:g[b]=(S||
+ will be treated as if it were 
+ because the \`*\` character must always follow a \`/\` in the pattern. To get rid of this warning, please change the route path to 
++s.replace(/\/*\*?$/,
+).replace(/[\\.*+^${}|()[\]]/g,
+).replace(/\/:([\w-]+)(\?)?/g,(f,p,m,g,b)=>{if(l.push({paramName:p,isOptional:m!=null}),m){let v=b.charAt(g+f.length);return v&&v!==
+}).replace(/\/([\w-]+)\?(\/|$)/g,
+)?(l.push({paramName:
+),[new RegExp(o,n?void 0:
+).map(n=>decodeURIComponent(n).replace(/\//g,
+)}catch(n){return ln(!1,`The URL path 
+)return s;if(!s.toLowerCase().startsWith(n.toLowerCase()))return null;let r=n.endsWith(
+)?n.length-1:n.length,l=s.charAt(r);return l&&l!==
+){let{pathname:r,search:l=
+?Es(s):s,u;return r?(r=hp(r),r.startsWith(
+)?u=hg(r.substring(1),
+?r.length>1&&r.pop():o!==
+&&r.push(o)}),r.length>1?r.join(
+?o=Es(s):(o={...s},Ue(!o.pathname||!o.pathname.includes(
+,o)),Ue(!o.pathname||!o.pathname.includes(
+,o)),Ue(!o.search||!o.search.includes(
+:o.pathname,p;if(f==null)p=r;else{let v=n.length-1;if(!l&&f.startsWith(
+;)_.shift(),v-=1;o.pathname=_.join(
+}let m=nv(o,p),g=f&&f!==
+);return!m.pathname.endsWith(
+)&&(g||b)&&(m.pathname+=
+),m}var hp=s=>s.replace(/[\\/]{2,}/g,
+)),Sl=s=>s.replace(/\/+$/,
+),sv=s=>Sl(s).replace(/^\/*/,
++s,lv=class{constructor(s,n,r,l=!1){this.status=s,this.statusText=n||
+&&typeof s.statusText==
+&&typeof s.internal==
+}var fp=typeof window<
+&&typeof window.document<
+&&typeof window.document.createElement<
+||!Hu.test(r))return{absoluteURL:void 0,isExternal:!1,to:r};let l=r,o=!1;if(fp)try{let u=new URL(window.location.href),f=rp.test(r)?new URL(Bb(r,u.protocol)):new URL(r),p=Cn(f.pathname,n);f.origin===u.origin&&p!=null?r=p+f.search+f.hash:o=!0}catch{ln(!1,`<Link to=
+> contains an invalid URL which will probably break when clicked - please update to a valid URL path.`)}return{absoluteURL:l,isExternal:o,to:r}}Object.getOwnPropertyNames(Object.prototype).sort().join(
+];new Set(gp);var uv=[
+,...gp];new Set(uv);var dv=[
+;var Dl=O.createContext(null);Dl.displayName=
+;var mv=O.createContext(new Map);mv.displayName=
+;var gv=O.createContext(null);gv.displayName=
+;var Vt=O.createContext(null);Vt.displayName=
+;var $r=O.createContext(null);$r.displayName=
+;var On=O.createContext({outlet:null,matches:[],isDataRoute:!1});On.displayName=
+;var qu=O.createContext(null);qu.displayName=
+&&n&&typeof n.status==
+&&typeof n.statusText==
+&&typeof n.location==
+&&typeof n.reloadDocument==
+);let{basename:r,navigator:l}=O.useContext(Vt),{hash:o,pathname:u,search:f}=Vr(s,{relative:n}),p=u;return r!==
+),O.useContext($r).location}var vp=
+);let s=O.useContext(Ns),{basename:n,navigator:r}=O.useContext(Vt),{matches:l}=O.useContext(On),{pathname:o}=Wt(),u=JSON.stringify(dp(l)),f=O.useRef(!1);return xp(()=>{f.current=!0}),O.useCallback((m,g={})=>{if(ln(f.current,vp),!f.current)return;if(typeof m==
+){r.go(m);return}let b=$u(m,JSON.parse(u),o,g.relative===
+&&(b.pathname=b.pathname===
+);let{navigator:l}=O.useContext(Vt),{matches:o}=O.useContext(On),u=o[o.length-1],f=u?u.params:{},p=u?u.pathname:
+,g=u&&u.route;{let C=g&&g.path||
+;Sp(p,!g||C.endsWith(
+),`You rendered descendant <Routes> (or called \`useRoutes()\`) at 
+>) but the parent route path has no trailing 
+. This means if you navigate deeper, the parent won't match anymore and therefore the child routes will never render.
+
+Please change the parent <Route path=
+>.`)}let b=Wt(),v;if(n){let C=typeof n==
+||((D=C.pathname)==null?void 0:D.startsWith(m)),`When overriding the location using \`<Routes location>\` or \`useRoutes(routes, location)\`, the location pathname must begin with the portion of the URL pathname that was matched by all parent routes. The current pathname base is 
+ was given in the \`location\` prop.`),v=C}else v=b;let _=v.pathname||
+){let C=m.replace(/^\//,
+).slice(C.length).join(
+)}let T=r&&r.state.matches.length?r.state.matches.map(C=>Object.assign(C,{route:r.manifest[C.route.id]||C.route})):ip(s,{pathname:S});ln(g||T!=null,`No routes matched location 
+ `),ln(T==null||T[T.length-1].route.element!==void 0||T[T.length-1].route.Component!==void 0||T[T.length-1].route.lazy!==void 0,`Matched leaf route at location 
+ does not have an element or Component. This means it will render an <Outlet /> with a null value by default resulting in an 
+ page.`);let j=kv(T&&T.map(C=>Object.assign({},C,{params:Object.assign({},f,C.params),pathname:Zt([m,l.encodeLocation?l.encodeLocation(C.pathname.replace(/%/g,
+)).pathname:C.pathname]),pathnameBase:C.pathnameBase===
+?m:Zt([m,l.encodeLocation?l.encodeLocation(C.pathnameBase.replace(/%/g,
+)).pathname:C.pathnameBase])})),o,r);return n&&j?O.createElement($r.Provider,{value:{location:{pathname:
+,mask:void 0,...v},navigationType:
+,backgroundColor:l},u={padding:
+,backgroundColor:l},f=null;return console.error(
+,s),f=O.createElement(O.Fragment,null,O.createElement(
+)),O.createElement(O.Fragment,null,O.createElement(
+}},n),r?O.createElement(
+,{style:o},r):null,f)}var jv=O.createElement(Sv,null),wp=class extends O.Component{constructor(s){super(s),this.state={location:s.location,revalidation:s.revalidation,error:s.error}}static getDerivedStateFromError(s){return{error:s}}static getDerivedStateFromProps(s,n){return n.location!==s.location||n.revalidation!==
+?{error:s.error,location:s.location,revalidation:s.revalidation}:{error:s.error!==void 0?s.error:n.error,location:n.location,revalidation:s.revalidation||n.revalidation}}componentDidCatch(s,n){this.props.onError?this.props.onError(s,n):console.error(
+,s)}render(){let s=this.state.error;if(this.context&&typeof s==
+in s&&typeof s.digest==
+in n&&typeof n.digest==
+){let l=bv(n.digest);if(l){let o=fu.get(n);if(o)throw o;let u=mp(l.location,r),f=u.absoluteURL||u.to;if(hv(f))throw new Error(
+);if(fp&&!fu.get(n))if(u.isExternal||l.reloadDocument)window.location.href=f;else{const p=Promise.resolve().then(()=>window.__reactRouterDataRouter.navigate(u.to,{replace:l.replace}));throw fu.set(n,p),p}return O.createElement(
+)}`),o=o.slice(0,Math.min(o.length,b+1))}let f=!1,p=-1;if(r&&l){f=l.renderFallback;for(let b=0;b<o.length;b++){let v=o[b];if((v.route.HydrateFallback||v.route.hydrateFallbackElement)&&(p=b),v.route.id){let{loaderData:_,errors:S}=l,T=v.route.loader&&!_.hasOwnProperty(v.route.id)&&(!S||S[v.route.id]===void 0);if(v.route.lazy||T){r.isStatic&&(f=!0),p>=0?o=o.slice(0,p+1):o=[o[0]];break}}}}let m=r==null?void 0:r.onError,g=l&&m?(b,v)=>{var _,S;m(b,{location:l.location,params:((S=(_=l.matches)==null?void 0:_[0])==null?void 0:S.params)??{},pattern:cv(l.matches),errorInfo:v})}:void 0;return o.reduceRight((b,v,_)=>{let S,T=!1,j=null,D=null;l&&(S=u&&v.route.id?u[v.route.id]:void 0,j=v.route.errorElement||jv,f&&(p<0&&_===0?(Sp(
+),r=O.useRef(!1);return xp(()=>{r.current=!0}),O.useCallback(async(o,u={})=>{ln(r.current,vp),r.current&&(typeof o==
+,children:n=null,location:r,navigationType:l=
+,navigator:o,static:u=!1,useTransitions:f}){Ue(!qr(),
+);let p=s.replace(/^\/*/,
+),m=O.useMemo(()=>({basename:p,navigator:o,static:u,useTransitions:f,future:{}}),[p,o,u,f]);typeof r==
+&&(r=Es(r));let{pathname:g=
+,mask:T}=r,j=O.useMemo(()=>{let D=Cn(g,p);return D==null?null:{location:{pathname:D,search:b,hash:v,state:_,key:S,mask:T},navigationType:l}},[p,g,b,v,_,S,l,T]);return ln(j!=null,`<Router basename=
+> is not able to match the URL 
+?l.type:l.type.name}] is not a <Route> component. All component children of <Routes> must be a <Route> or <React.Fragment>`),Ue(!l.props.index||!l.props.children,
+);let f={id:l.props.id||u.join(
+),caseSensitive:l.props.caseSensitive,element:l.props.element,Component:l.props.Component,index:l.props.index,path:l.props.path,middleware:l.props.middleware,loader:l.props.loader,action:l.props.action,hydrateFallbackElement:l.props.hydrateFallbackElement,HydrateFallback:l.props.HydrateFallback,errorElement:l.props.errorElement,ErrorBoundary:l.props.ErrorBoundary,hasErrorBoundary:l.props.hasErrorBoundary===!0||l.props.ErrorBoundary!=null||l.props.errorElement!=null,shouldRevalidate:l.props.shouldRevalidate,handle:l.props.handle,lazy:l.props.lazy};l.props.children&&(f.children=Eu(l.props.children,u)),r.push(f)}),r}var bl=
+),0),ol=!1}catch{ol=!0}return ol}var Gv=new Set([
+ is not a valid \`encType\` for \`<Form>\`/\`<fetcher.Form>\` and will default to 
+);l=p?Cn(p,n):null,r=s.getAttribute(
+)||bl,o=mu(s.getAttribute(
+))||vl,u=new FormData(s)}else if(Lv(s)||Hv(s)&&(s.type===
+)){let p=s.form;if(p==null)throw new Error('Cannot submit a <button> or <input type=
+> without a <form>');let m=s.getAttribute(
+);if(l=m?Cn(m,n):null,r=s.getAttribute(
+))||mu(p.getAttribute(
+))||vl,u=new FormData(p,s),!Vv()){let{name:g,type:b,value:v}=s;if(b===
+)}else g&&u.append(g,v)}}else{if(Ul(s))throw new Error('Cannot submit element that is not <form>, <button>, or <input type=
+>');r=bl,l=null,o=vl,f=s}return u&&o===
+&&(f=u,u=void 0),{action:l,method:r.toLowerCase(),encType:o,formData:u,body:f}}Object.getOwnPropertyNames(Object.prototype).sort().join(
+?new URL(s,typeof window>
+:window.location.origin):s;return r?o.pathname.endsWith(
+)?o.pathname=`${o.pathname}_.${l}`:o.pathname=`${o.pathname}.${l}`:o.pathname===
+?o.pathname=`_root.${l}`:n&&Cn(o.pathname,n)===
+&&typeof s.imageSrcSet==
+&&typeof s.imageSizes==
+?n.filter((m,g)=>f(m,g)||p(m,g)):u===
+?n.filter((m,g)=>{var v;let b=l.routes[m.route.id];if(!b||!b.hasLoader)return!1;if(f(m,g)||p(m,g))return!0;if(m.route.shouldRevalidate){let _=m.route.shouldRevalidate({currentUrl:new URL(o.pathname+o.search+o.hash,window.origin),currentParams:((v=r[0])==null?void 0:v.params)||{},nextUrl:new URL(s,window.origin),nextParams:m.params,defaultShouldRevalidate:!0});if(typeof _==
+),s}var Yu=O.createContext(void 0);Yu.displayName=
+){let j=C=>{C.forEach(k=>{f(k.isIntersecting)})},D=new IntersectionObserver(j,{threshold:.5});return _.current&&D.observe(_.current),()=>{D.disconnect()}}},[s]),O.useEffect(()=>{if(l){let j=setTimeout(()=>{f(!0)},100);return()=>{clearTimeout(j)}}},[l]);let S=()=>{o(!0)},T=()=>{o(!1),f(!1)};return r?s!==
+),m=!1,g=[];for(let b of n)typeof b.route.shouldRevalidate==
+?m=!0:g.push(b.route.id);return m&&g.length>0&&p.searchParams.set(
+)),[p.pathname+p.search]},[u,o.v8_trailingSlashAwareDataRequests,s,l,n]);return O.createElement(O.Fragment,null,f.map(p=>O.createElement(
+),[s,n,g,u,l]),v=O.useMemo(()=>mg(s,n,g,u,l,
+),[s,n,g,u,l]),_=O.useMemo(()=>{if(s===l.pathname+l.search+l.hash)return[];let j=new Set,D=!1;if(n.forEach(k=>{var V;let A=u.routes[k.route.id];!A||!A.hasLoader||(!b.some(P=>P.route.id===k.route.id)&&k.route.id in m&&((V=f[k.route.id])!=null&&V.shouldRevalidate)||A.hasClientLoader?D=!0:j.add(k.route.id))}),j.size===0)return[];let C=jp(s,p,o.v8_trailingSlashAwareDataRequests,
+);return D&&j.size>0&&C.searchParams.set(
+,n.filter(k=>j.has(k.route.id)).map(k=>k.route.id).join(
+)),[C.pathname+C.search]},[p,o.v8_trailingSlashAwareDataRequests,m,l,u,b,n,s,f]),S=O.useMemo(()=>Jv(v,u),[v,u]),T=tx(v);return O.createElement(O.Fragment,null,_.map(j=>O.createElement(
+,href:j,...r})),S.map(j=>O.createElement(
+,href:j,...r})),T.map(({key:j,link:D})=>O.createElement(
+?r(n):r!=null&&(r.current=n)})}}var rx=typeof window<
+;try{rx&&(window.__reactRouterVersion=
+,relative:o,reloadDocument:u,replace:f,mask:p,state:m,target:g,to:b,preventScrollReset:v,viewTransition:_,defaultShouldRevalidate:S,...T},j){let{basename:D,navigator:C,useTransitions:k}=O.useContext(Vt),A=typeof b==
+&&Hu.test(b),V=mp(b,D);b=V.to;let P=xv(b,{relative:o}),K=Wt(),X=null;if(p){let Ve=$u(p,[],K.mask?K.mask.pathname:
+&&(Ve.pathname=Ve.pathname===
+,{...T,...At,href:(Rt?X:void 0)||V.absoluteURL||P,onClick:Rt?De:n,ref:sx(j,me),target:g,
+:void 0});return ke&&!A?O.createElement(O.Fragment,null,lt,O.createElement(ex,{page:P})):lt});st.displayName=
+,caseSensitive:r=!1,className:l=
+,end:o=!1,style:u,to:f,viewTransition:p,children:m,...g},b){let v=Vr(f,{relative:g.relative}),_=Wt(),S=O.useContext(Dl),{navigator:T,basename:j}=O.useContext(Vt),D=S!=null&&gx(v)&&p===!0,C=T.encodeLocation?T.encodeLocation(v).pathname:v.pathname,k=_.pathname,A=S&&S.navigation&&S.navigation.location?S.navigation.location.pathname:null;r||(k=k.toLowerCase(),A=A?A.toLowerCase():null,C=C.toLowerCase()),A&&j&&(A=Cn(A,j)||A);const V=C!==
+)?C.length-1:C.length;let P=k===C||!o&&k.startsWith(C)&&k.charAt(V)===
+,K=A!=null&&(A===C||!o&&A.startsWith(C)&&A.charAt(C.length)===
+),X={isActive:P,isPending:K,isTransitioning:D},ke=P?n:void 0,me;typeof l==
+:null].filter(Boolean).join(
+?u(X):u;return O.createElement(st,{...g,
+:ke,className:me,ref:b,style:At,to:f,viewTransition:p},typeof m==
+?m(X):m)});lx.displayName=
+;var ox=O.forwardRef(({discover:s=
+,fetcherKey:n,navigate:r,reloadDocument:l,replace:o,state:u,method:f=bl,action:p,onSubmit:m,relative:g,preventScrollReset:b,viewTransition:v,defaultShouldRevalidate:_,...S},T)=>{let{useTransitions:j}=O.useContext(Vt),D=fx(),C=mx(p,{relative:g}),k=f.toLowerCase()===
+&&Hu.test(p),V=P=>{if(m&&m(P),P.defaultPrevented)return;P.preventDefault();let K=P.nativeEvent.submitter,X=(K==null?void 0:K.getAttribute(
+))||f,ke=()=>D(K||P.currentTarget,{fetcherKey:n,method:X,navigate:r,replace:o,state:u,relative:g,preventScrollReset:b,viewTransition:v,defaultShouldRevalidate:_});j&&r!==!1?O.startTransition(()=>ke()):ke()};return O.createElement(
+,{ref:T,method:k,action:C,onSubmit:l?m:V,...S,
+:void 0})});ox.displayName=
+);let[o]=l.matches.slice(-1),u={...Vr(s||
+,{relative:n})},f=Wt();if(s==null){u.search=f.search;let p=new URLSearchParams(u.search),m=p.getAll(
+),m.filter(v=>v).forEach(v=>p.append(
+,v));let b=p.toString();u.search=b?`?${b}`:
+)&&o.route.index&&(u.search=u.search?u.search.replace(/^\?/,
+&&(u.pathname=u.pathname===
+);let{basename:l}=Ep(
+,l){super(n),this.name=r,this.context=l}toJSON(){return{name:this.name,message:this.message,context:this.context}}}class bx extends Iu{constructor(n){super(
+,n)}}class gg extends Iu{constructor(n){super(
+,n)}}class pg extends Iu{constructor(n){super(
+]=S,T.searchParams.set(
+,S));let j;const D=!!p&&Object.keys(p).some(K=>K.toLowerCase()===
+&&g instanceof Blob||g instanceof ArrayBuffer?(_[
+,j=g):typeof FormData<
+&&g instanceof FormData?j=g:(_[
+,j=JSON.stringify(g)):g&&typeof g!=
+&&g instanceof Blob)&&!(g instanceof ArrayBuffer)&&!(typeof FormData<
+&&g instanceof FormData)?j=JSON.stringify(g):j=g;let C=b;v&&(f=new AbortController,u=setTimeout(()=>f.abort(),v),b?(C=f.signal,b.addEventListener(
+,()=>f.abort())):C=f.signal);const k=yield this.fetch(T.toString(),{method:m||
+,headers:Object.assign(Object.assign(Object.assign({},_),this.headers),p),body:j,signal:C}).catch(K=>{throw new bx(K)}),A=k.headers.get(
+)throw new gg(k);if(!k.ok)throw new pg(k);let V=((o=k.headers.get(
+))!==null&&o!==void 0?o:
+)[0].trim(),P;return V===
+?P=yield k.json():V===
+?P=yield k.blob():V===
+?P=yield k.formData():P=yield k.text(),{data:P,error:null,response:k}}catch(p){return{data:null,error:p,response:p instanceof pg||p instanceof gg?p.context:void 0}}finally{u&&clearTimeout(u)}})}}const Np=3,yg=s=>Math.min(1e3*2**s,3e4),xx=[520,503],kp=[
+];var bg=class extends Error{constructor(s){super(s.message),this.name=
+);return this.shouldStripNulls=!0,this}setHeader(s,n){return this.headers=new Headers(this.headers),this.headers.set(s,n),this}retry(s){return this.retryEnabled=s,this}then(s,n){var r=this;if(this.schema===void 0||([
+].includes(this.method)?this.headers.set(
+,this.schema):this.headers.set(
+,this.schema)),this.method!==
+),this.shouldStripNulls){const f=this.headers.get(
+)}const l=this.fetch;let u=(async()=>{let f=0;for(;;){const g={};r.headers.forEach((v,_)=>{g[_]=v}),f>0&&(g[
+]=String(f));let b;try{b=await l(r.url.toString(),{method:r.method,headers:g,body:JSON.stringify(r.body,(v,_)=>typeof _==
+?_.toString():_),signal:r.signal})}catch(v){if((v==null?void 0:v.name)===
+||(v==null?void 0:v.code)===
+||!kp.includes(r.method))throw v;if(r.retryEnabled&&f<Np){const _=yg(f);f++,await vg(_,r.signal);continue}throw v}if(_x(r.method,b.status,f,r.retryEnabled)){var p,m;const v=(p=(m=b.headers)===null||m===void 0?void 0:m.get(
+))!==null&&p!==void 0?p:null,_=v!==null?Math.max(0,parseInt(v,10)||0)*1e3:yg(f);await b.text(),f++,await vg(_,r.signal);continue}return await r.processResponse(b)}})();return this.shouldThrowOnError||(u=u.catch(f=>{var p;let m=
+;const v=f==null?void 0:f.cause;if(v){var _,S,T,j;const k=(_=v==null?void 0:v.message)!==null&&_!==void 0?_:
+,A=(S=v==null?void 0:v.code)!==null&&S!==void 0?S:
+;m=`${(T=f==null?void 0:f.name)!==null&&T!==void 0?T:
+}: ${f==null?void 0:f.message}`,m+=`
+
+Caused by: ${(j=v==null?void 0:v.name)!==null&&j!==void 0?j:
+}: ${k}`,A&&(m+=` (${A})`),v!=null&&v.stack&&(m+=`
+${v.stack}`)}else{var D;m=(D=f==null?void 0:f.stack)!==null&&D!==void 0?D:
+}const C=this.url.toString().length;return(f==null?void 0:f.name)===
+||(f==null?void 0:f.code)===
+}: ${f==null?void 0:f.message}`,details:m,hint:g,code:b},data:null,count:null,status:0,statusText:
+}})),u.then(s,n)}async processResponse(s){var n=this;let r=null,l=null,o=null,u=s.status,f=s.statusText;if(s.ok){var p,m;if(n.method!==
+){var g;const _=await s.text();if(_!==
+)l=_;else if(n.headers.get(
+)&&(!((g=n.headers.get(
+))===null||g===void 0)&&g.includes(
+)))l=_;else try{l=JSON.parse(_)}catch{if(r={message:_},l=null,n.shouldThrowOnError)throw new bg({message:_,details:
+})}}const b=(p=n.headers.get(
+))===null||p===void 0?void 0:p.match(/count=(exact|planned|estimated)/),v=(m=s.headers.get(
+))===null||m===void 0?void 0:m.split(
+);b&&v&&v.length>1&&(o=parseInt(v[1])),n.isMaybeSingle&&Array.isArray(l)&&(l.length>1?(r={code:
+,details:`Results contain ${l.length} rows, application/vnd.pgrst.object+json requires 1 row`,hint:null,message:
+},l=null,o=null,u=406,f=
+):l.length===1?l=l[0]:l=null)}else{const b=await s.text();try{r=JSON.parse(b),Array.isArray(r)&&s.status===404&&(l=[],r=null,u=200,f=
+)}catch{s.status===404&&b===
+):r={message:b}}if(r&&n.shouldThrowOnError)throw new bg(r)}return{success:r===null,error:r,data:l,count:o,status:u,statusText:f}}returns(){return this}overrideTypes(){return this}},Sx=class extends wx{throwOnError(){return super.throwOnError()}select(s){let n=!1;const r=(s??
+).map(l=>/\s/.test(l)&&!n?
+return=representation
+application/vnd.pgrst.object+json
+),{url:p,headers:m}=this.cloneRequestState();return p.searchParams.set(
+,`count=${l}`),new bs({method:o,url:p,headers:m,schema:this.schema,fetch:this.fetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}insert(s,{count:n,defaultToNull:r=!0}={}){var l;const o=
+,{url:u,headers:f}=this.cloneRequestState();if(n&&f.append(
+,`count=${n}`),r||f.append(
+),Array.isArray(s)){const p=s.reduce((m,g)=>m.concat(Object.keys(g)),[]);if(p.length>0){const m=[...new Set(p)].map(g=>`
+`);u.searchParams.set(
+))}}return new bs({method:o,url:u,headers:f,schema:this.schema,body:s,fetch:(l=this.fetch)!==null&&l!==void 0?l:fetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}upsert(s,{onConflict:n,ignoreDuplicates:r=!1,count:l,defaultToNull:o=!0}={}){var u;const f=
+,{url:p,headers:m}=this.cloneRequestState();if(m.append(
+}-duplicates`),n!==void 0&&p.searchParams.set(
+,`count=${l}`),o||m.append(
+),Array.isArray(s)){const g=s.reduce((b,v)=>b.concat(Object.keys(v)),[]);if(g.length>0){const b=[...new Set(g)].map(v=>`
+`);p.searchParams.set(
+))}}return new bs({method:f,url:p,headers:m,schema:this.schema,body:s,fetch:(u=this.fetch)!==null&&u!==void 0?u:fetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}update(s,{count:n}={}){var r;const l=
+,{url:o,headers:u}=this.cloneRequestState();return n&&u.append(
+,`count=${n}`),new bs({method:l,url:o,headers:u,schema:this.schema,body:s,fetch:(r=this.fetch)!==null&&r!==void 0?r:fetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}delete({count:s}={}){var n;const r=
+,{url:l,headers:o}=this.cloneRequestState();return s&&o.append(
+;return Or=typeof Symbol==
+&&typeof Symbol.iterator==
+&&n.constructor===Symbol&&n!==Symbol.prototype?
+||!s)return s;var r=s[Symbol.toPrimitive];if(r!==void 0){var l=r.call(s,n);if(Or(l)!=
+)return l;throw new TypeError(
+,T,{once:!0}),m(g,cl(cl({},b),{},{signal:v.signal})).finally(()=>{clearTimeout(_),S.removeEventListener(
+,T)})}return m(g,cl(cl({},b),{},{signal:v.signal})).finally(()=>clearTimeout(_))}:this.fetch=m,this.retry=p}from(n){if(!n||typeof n!=
+);return new jx(new URL(`${this.url}/${n}`),{headers:new Headers(this.headers),schema:this.schemaName,fetch:this.fetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}schema(n){return new Tp(this.url,{headers:this.headers,schema:n,fetch:this.fetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}rpc(n,r={},{head:l=!1,get:o=!1,count:u}={}){var f;let p;const m=new URL(`${this.url}/rpc/${n}`);let g;const b=S=>S!==null&&typeof S==
+&&(!Array.isArray(S)||S.some(b)),v=l&&Object.values(r).some(b);v?(p=
+,Object.entries(r).filter(([S,T])=>T!==void 0).map(([S,T])=>[S,Array.isArray(T)?`{${T.join(
+)}}`:`${T}`]).forEach(([S,T])=>{m.searchParams.append(S,T)})):(p=
+,g=r);const _=new Headers(this.headers);return v?_.set(
+,u?`count=${u},return=minimal`:
+,`count=${u}`),new bs({method:p,url:m,headers:_,schema:this.schemaName,body:g,fetch:(f=this.fetch)!==null&&f!==void 0?f:fetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}};class Ax{constructor(){}static detectEnvironment(){var n;if(typeof WebSocket<
+,wsConstructor:WebSocket};const r=globalThis;if(typeof globalThis<
+&&typeof r.WebSocket<
+,wsConstructor:r.WebSocket};const l=typeof global<
+?global:void 0;if(l&&typeof l.WebSocket<
+,wsConstructor:l.WebSocket};if(typeof globalThis<
+&&typeof r.WebSocketPair<
+&&typeof globalThis.WebSocket>
+};if(typeof globalThis<
+&&r.EdgeRuntime||typeof navigator<
+&&(!((n=navigator.userAgent)===null||n===void 0)&&n.includes(
+};const o=globalThis.process;if(o){const u=o.versions;if(u&&u.node)return{type:
+}}static getWebSocketConstructor(){const n=this.detectEnvironment();if(n.wsConstructor)return n.wsConstructor;let r=n.error||
+;throw n.workaround&&(r+=`
+
+Suggested solution: ${n.workaround}`),new Error(r)}static isWebSocketSupported(){try{return this.detectEnvironment().type===
+}catch{return!1}}}const Rx=
+,Cx=`realtime-js/${Rx}`,Ox=
+,Dx=Ap,Mx=1e4,Ux=100,ra={closed:
+};class zx{constructor(n){this.HEADER_LENGTH=1,this.USER_BROADCAST_PUSH_META_LENGTH=6,this.KINDS={userBroadcastPush:3,userBroadcast:4},this.BINARY_ENCODING=0,this.JSON_ENCODING=1,this.BROADCAST_EVENT=
+,this.allowedMetadataKeys=[],this.allowedMetadataKeys=n??[]}encode(n,r){if(n.event===this.BROADCAST_EVENT&&!(n.payload instanceof ArrayBuffer)&&typeof n.payload.event==
+)return r(this._binaryEncodeUserBroadcastPush(n));let l=[n.join_ref,n.ref,n.topic,n.event,n.payload];return r(JSON.stringify(l))}_binaryEncodeUserBroadcastPush(n){var r;return this._isArrayBuffer((r=n.payload)===null||r===void 0?void 0:r.payload)?this._encodeBinaryUserBroadcastPush(n):this._encodeJsonUserBroadcastPush(n)}_encodeBinaryUserBroadcastPush(n){var r,l;const o=(l=(r=n.payload)===null||r===void 0?void 0:r.payload)!==null&&l!==void 0?l:new ArrayBuffer(0);return this._encodeUserBroadcastPush(n,this.BINARY_ENCODING,o)}_encodeJsonUserBroadcastPush(n){var r,l;const o=(l=(r=n.payload)===null||r===void 0?void 0:r.payload)!==null&&l!==void 0?l:{},f=new TextEncoder().encode(JSON.stringify(o)).buffer;return this._encodeUserBroadcastPush(n,this.JSON_ENCODING,f)}_encodeUserBroadcastPush(n,r,l){var o,u;const f=new TextEncoder,p=f.encode(n.topic),m=f.encode((o=n.ref)!==null&&o!==void 0?o:
+),g=f.encode((u=n.join_ref)!==null&&u!==void 0?u:
+),b=f.encode(n.payload.event),v=this.allowedMetadataKeys?this._pick(n.payload,this.allowedMetadataKeys):{},_=f.encode(Object.keys(v).length===0?
+:JSON.stringify(v));if(g.length>255)throw new Error(`joinRef length ${g.length} exceeds maximum of 255`);if(m.length>255)throw new Error(`ref length ${m.length} exceeds maximum of 255`);if(p.length>255)throw new Error(`topic length ${p.length} exceeds maximum of 255`);if(b.length>255)throw new Error(`userEvent length ${b.length} exceeds maximum of 255`);if(_.length>255)throw new Error(`metadata length ${_.length} exceeds maximum of 255`);const S=this.USER_BROADCAST_PUSH_META_LENGTH+g.length+m.length+p.length+b.length+_.length,T=new ArrayBuffer(this.HEADER_LENGTH+S),j=new DataView(T),D=new Uint8Array(T);let C=0;j.setUint8(C++,this.KINDS.userBroadcastPush),j.setUint8(C++,g.length),j.setUint8(C++,m.length),j.setUint8(C++,p.length),j.setUint8(C++,b.length),j.setUint8(C++,_.length),j.setUint8(C++,r),D.set(g,C),C+=g.length,D.set(m,C),C+=m.length,D.set(p,C),C+=p.length,D.set(b,C),C+=b.length,D.set(_,C),C+=_.length;var k=new Uint8Array(T.byteLength+l.byteLength);return k.set(new Uint8Array(T),0),k.set(new Uint8Array(l),T.byteLength),k.buffer}decode(n,r){if(this._isArrayBuffer(n)){let l=this._binaryDecode(n);return r(l)}if(typeof n==
+){const l=JSON.parse(n),[o,u,f,p,m]=l;return r({join_ref:o,ref:u,topic:f,event:p,payload:m})}return r({})}_binaryDecode(n){const r=new DataView(n),l=r.getUint8(0),o=new TextDecoder;switch(l){case this.KINDS.userBroadcast:return this._decodeUserBroadcast(n,r,o)}}_decodeUserBroadcast(n,r,l){const o=r.getUint8(1),u=r.getUint8(2),f=r.getUint8(3),p=r.getUint8(4);let m=this.HEADER_LENGTH+4;const g=l.decode(n.slice(m,m+o));m=m+o;const b=l.decode(n.slice(m,m+u));m=m+u;const v=l.decode(n.slice(m,m+f));m=m+f;const _=n.slice(m,n.byteLength),S=p===this.JSON_ENCODING?JSON.parse(l.decode(_)):_,T={type:this.BROADCAST_EVENT,event:b,payload:S};return f>0&&(T.meta=JSON.parse(v)),{join_ref:null,ref:null,topic:g,event:this.BROADCAST_EVENT,payload:T}}_isArrayBuffer(n){var r;return n instanceof ArrayBuffer||((r=n==null?void 0:n.constructor)===null||r===void 0?void 0:r.name)===
+}_pick(n,r){return!n||typeof n!=
+})(Re||(Re={}));const wg=(s,n,r={})=>{var l;const o=(l=r.skipTypes)!==null&&l!==void 0?l:[];return n?Object.keys(n).reduce((u,f)=>(u[f]=Lx(f,s,n,o),u),{}):{}},Lx=(s,n,r,l)=>{const o=n.find(p=>p.name===s),u=o==null?void 0:o.type,f=r[s];return u&&!l.includes(u)?Cp(u,f):Tu(f)},Cp=(s,n)=>{if(s.charAt(0)===
+){const r=s.slice(1,s.length);return qx(n,r)}switch(s){case Re.bool:return Bx(n);case Re.float4:case Re.float8:case Re.int2:case Re.int4:case Re.int8:case Re.numeric:case Re.oid:return Hx(n);case Re.json:case Re.jsonb:return $x(n);case Re.timestamp:return Vx(n);case Re.abstime:case Re.date:case Re.daterange:case Re.int4range:case Re.int8range:case Re.money:case Re.reltime:case Re.text:case Re.time:case Re.timestamptz:case Re.timetz:case Re.tsrange:case Re.tstzrange:return Tu(n);default:return Tu(n)}},Tu=s=>s,Bx=s=>{switch(s){case
+:return!1;default:return s}},Hx=s=>{if(typeof s==
+){const n=parseFloat(s);if(!Number.isNaN(n))return n}return s},$x=s=>{if(typeof s==
+)try{return JSON.parse(s)}catch{return s}return s},qx=(s,n)=>{if(typeof s!=
+)return s;const r=s.length-1,l=s[r];if(s[0]===
+){let u;const f=s.slice(1,r);try{u=JSON.parse(
+):[]}return u.map(p=>Cp(n,p))}return s},Vx=s=>typeof s==
+):s,Op=s=>{const n=new URL(s);return n.protocol=n.protocol.replace(/^ws/i,
+),n.pathname=n.pathname.replace(/\/+$/,
+).replace(/\/socket\/websocket$/i,
+).replace(/\/socket$/i,
+).replace(/\/websocket$/i,
+:n.pathname=n.pathname+
+,n.href};var ws=s=>typeof s==
+?self:null,vs=typeof window<
+?window:null,an=Gx||vs||globalThis,Px=
+,Kx=1e4,Yx=1e3,Ix=100,sn={connecting:0,open:1,closing:2,closed:3},yt={closed:
+},Jx={complete:4},Ru=
+)||(this.startTimeout(),this.sent=!0,this.channel.socket.push({topic:this.channel.topic,event:this.event,payload:this.payload(),ref:this.ref,join_ref:this.channel.joinRef()}))}receive(s,n){return this.hasReceived(s)&&n(this.receivedResp.response),this.recHooks.push({status:s,callback:n}),this}reset(){this.cancelRefEvent(),this.ref=null,this.refEvent=null,this.receivedResp=null,this.sent=!1}destroy(){this.cancelRefEvent(),this.cancelTimeout()}matchReceive({status:s,response:n,_ref:r}){this.recHooks.filter(l=>l.status===s).forEach(l=>l.callback(n))}cancelRefEvent(){this.refEvent&&this.channel.off(this.refEvent)}cancelTimeout(){clearTimeout(this.timeoutTimer),this.timeoutTimer=null}startTimeout(){this.timeoutTimer&&this.cancelTimeout(),this.ref=this.channel.socket.makeRef(),this.refEvent=this.channel.replyEventName(this.ref),this.channel.on(this.refEvent,s=>{this.cancelRefEvent(),this.cancelTimeout(),this.receivedResp=s,this.matchReceive(s)}),this.timeoutTimer=setTimeout(()=>{this.trigger(
+,{})},this.timeout)}hasReceived(s){return this.receivedResp&&this.receivedResp.status===s}trigger(s,n){this.channel.trigger(this.refEvent,{status:s,response:n})}},Dp=class{constructor(s,n){this.callback=s,this.timerCalc=n,this.timer=void 0,this.tries=0}reset(){this.tries=0,clearTimeout(this.timer)}scheduleTimeout(){clearTimeout(this.timer),this.timer=setTimeout(()=>{this.tries=this.tries+1,this.callback()},this.timerCalc(this.tries+1))}},Xx=class{constructor(s,n,r){this.state=yt.closed,this.topic=s,this.params=ws(n||{}),this.socket=r,this.bindings=[],this.bindingRef=0,this.timeout=this.socket.timeout,this.joinedOnce=!1,this.joinPush=new ul(this,Tn.join,this.params,this.timeout),this.pushBuffer=[],this.stateChangeRefs=[],this.rejoinTimer=new Dp(()=>{this.socket.isConnected()&&this.rejoin()},this.socket.rejoinAfterMs),this.stateChangeRefs.push(this.socket.onError(()=>this.rejoinTimer.reset())),this.stateChangeRefs.push(this.socket.onOpen(()=>{this.rejoinTimer.reset(),this.isErrored()&&this.rejoin()})),this.joinPush.receive(
+,()=>{this.state=yt.joined,this.rejoinTimer.reset(),this.pushBuffer.forEach(l=>l.send()),this.pushBuffer=[]}),this.joinPush.receive(
+,l=>{this.state=yt.errored,this.socket.hasLogger()&&this.socket.log(
+,`error ${this.topic}`,l),this.socket.isConnected()&&this.rejoinTimer.scheduleTimeout()}),this.onClose(()=>{this.rejoinTimer.reset(),this.socket.hasLogger()&&this.socket.log(
+,`close ${this.topic}`),this.state=yt.closed,this.socket.remove(this)}),this.onError(l=>{this.socket.hasLogger()&&this.socket.log(
+,`error ${this.topic}`,l),this.isJoining()&&this.joinPush.reset(),this.state=yt.errored,this.socket.isConnected()&&this.rejoinTimer.scheduleTimeout()}),this.joinPush.receive(
+,()=>{this.socket.hasLogger()&&this.socket.log(
+,`timeout ${this.topic}`,this.joinPush.timeout),new ul(this,Tn.leave,ws({}),this.timeout).send(),this.state=yt.errored,this.joinPush.reset(),this.socket.isConnected()&&this.rejoinTimer.scheduleTimeout()}),this.on(Tn.reply,(l,o)=>{this.trigger(this.replyEventName(o),l)})}join(s=this.timeout){if(this.joinedOnce)throw new Error(
+);return this.timeout=s,this.joinedOnce=!0,this.rejoin(),this.joinPush}teardown(){this.pushBuffer.forEach(s=>s.destroy()),this.pushBuffer=[],this.rejoinTimer.reset(),this.joinPush.destroy(),this.state=yt.closed,this.bindings=[]}onClose(s){this.on(Tn.close,s)}onError(s){return this.on(Tn.error,n=>s(n))}on(s,n){let r=this.bindingRef++;return this.bindings.push({event:s,ref:r,callback:n}),r}off(s,n){this.bindings=this.bindings.filter(r=>!(r.event===s&&(typeof n>
+,`leave ${this.topic}`),this.trigger(Tn.close,
+)},r=new ul(this,Tn.leave,ws({}),s);return r.receive(
+,()=>n()),r.send(),this.canPush()||r.trigger(
+,{}),r}onMessage(s,n,r){return n}filterBindings(s,n,r){return!0}isMember(s,n,r,l){return this.topic!==s?!1:l&&l!==this.joinRef()?(this.socket.hasLogger()&&this.socket.log(
+,{topic:s,event:n,payload:r,joinRef:l}),!1):!0}joinRef(){return this.joinPush.ref}rejoin(s=this.timeout){this.isLeaving()||(this.socket.leaveOpenTopic(this.topic),this.state=yt.joining,this.joinPush.resend(s))}trigger(s,n,r,l){let o=this.onMessage(s,n,r,l);if(n&&!o)throw new Error(
+);let u=this.bindings.filter(f=>f.event===s&&this.filterBindings(f,n,r));for(let f=0;f<u.length;f++)u[f].callback(o,r,l||this.joinRef())}replyEventName(s){return`chan_reply_${s}`}isClosed(){return this.state===yt.closed}isErrored(){return this.state===yt.errored}isJoined(){return this.state===yt.joined}isJoining(){return this.state===yt.joining}isLeaving(){return this.state===yt.leaving}},jl=class{static request(s,n,r,l,o,u,f){if(an.XDomainRequest){let p=new an.XDomainRequest;return this.xdomainRequest(p,s,n,l,o,u,f)}else if(an.XMLHttpRequest){let p=new an.XMLHttpRequest;return this.xhrRequest(p,s,n,r,l,o,u,f)}else{if(an.fetch&&an.AbortController)return this.fetchRequest(s,n,r,l,o,u,f);throw new Error(
+)}}static fetchRequest(s,n,r,l,o,u,f){let p={method:s,headers:r,body:l},m=null;return o&&(m=new AbortController,setTimeout(()=>m.abort(),o),p.signal=m.signal),an.fetch(n,p).then(g=>g.text()).then(g=>this.parseJSON(g)).then(g=>f&&f(g)).catch(g=>{g.name===
+&&u?u():f&&f(null)}),m}static xdomainRequest(s,n,r,l,o,u,f){return s.timeout=o,s.open(n,r),s.onload=()=>{let p=this.parseJSON(s.responseText);f&&f(p)},u&&(s.ontimeout=u),s.onprogress=()=>{},s.send(l),s}static xhrRequest(s,n,r,l,o,u,f,p){s.open(n,r,!0),s.timeout=u;for(let[m,g]of Object.entries(l))s.setRequestHeader(m,g);return s.onerror=()=>p&&p(null),s.onreadystatechange=()=>{if(s.readyState===Jx.complete&&p){let m=this.parseJSON(s.responseText);p(m)}},f&&(s.ontimeout=f),s.send(o),s}static parseJSON(s){if(!s||s===
+)return null;try{return JSON.parse(s)}catch{return console&&console.log(
+,s),null}}static serialize(s,n){let r=[];for(var l in s){if(!Object.prototype.hasOwnProperty.call(s,l))continue;let o=n?`${n}[${l}]`:l,u=s[l];typeof u==
+?r.push(this.serialize(u,o)):r.push(encodeURIComponent(o)+
++encodeURIComponent(u))}return r.join(
+)}static appendParams(s,n){if(Object.keys(n).length===0)return s;let r=s.match(/\?/)?
+;return`${s}${r}${this.serialize(n)}`}},Qx=s=>{let n=
+).replace(new RegExp(
++Au.longpoll)}endpointURL(){return jl.appendParams(this.pollEndpoint,{token:this.token})}closeAndRetry(s,n,r){this.close(s,n,r),this.readyState=sn.connecting}ontimeout(){this.onerror(
+),this.closeAndRetry(1005,
+,!1)}isActive(){return this.readyState===sn.open||this.readyState===sn.connecting}poll(){const s={Accept:
+};this.authToken&&(s[
+]=this.authToken),this.ajax(
+,s,null,()=>this.ontimeout(),n=>{if(n){var{status:r,token:l,messages:o}=n;if(r===410&&this.token!==null){this.onerror(410),this.closeAndRetry(3410,
+,!1);return}this.token=l}else r=0;switch(r){case 200:o.forEach(u=>{setTimeout(()=>this.onmessage({data:u}),0)}),this.poll();break;case 204:this.poll();break;case 410:this.readyState=sn.open,this.onopen({}),this.poll();break;case 403:this.onerror(403),this.close(1008,
+,!1);break;case 0:case 500:this.onerror(500),this.closeAndRetry(1011,
+,500);break;default:throw new Error(`unhandled poll status ${r}`)}})}send(s){typeof s!=
+&&(s=Qx(s)),this.currentBatch?this.currentBatch.push(s):this.awaitingBatchAck?this.batchBuffer.push(s):(this.currentBatch=[s],this.currentBatchTimer=setTimeout(()=>{this.batchSend(this.currentBatch),this.currentBatch=null},0))}batchSend(s,n=0){this.awaitingBatchAck=!0;const r=n+Ix,l=s.slice(n,r);this.ajax(
+},l.join(`
+`),()=>this.onerror(
+),o=>{!o||o.status!==200?(this.awaitingBatchAck=!1,this.onerror(o&&o.status),this.closeAndRetry(1011,
+,!1)):r<s.length?this.batchSend(s,r):this.batchBuffer.length>0?(this.batchSend(this.batchBuffer),this.batchBuffer=[]):this.awaitingBatchAck=!1})}close(s,n,r){for(let o of this.reqs)o.abort();this.readyState=sn.closed;let l=Object.assign({code:1e3,reason:void 0,wasClean:!0},{code:s,reason:n,wasClean:r});this.batchBuffer=[],clearTimeout(this.currentBatchTimer),this.currentBatchTimer=null,typeof CloseEvent<
+?this.onclose(new CloseEvent(
+,l)):this.onclose(l)}ajax(s,n,r,l,o){let u,f=()=>{this.reqs.delete(u),l()};u=jl.request(s,this.endpointURL(),n,r,this.timeout,f,p=>{this.reqs.delete(u),this.isActive()&&o(p)}),this.reqs.add(u)}},Zx=class Nr{constructor(n,r={}){let l=r.events||{state:
+),this.assertFieldSize(m.byteLength,
+),this.assertFieldSize(g.byteLength,
+),this.assertFieldSize(b.byteLength,
+);let v=this.META_LENGTH+p.byteLength+m.byteLength+g.byteLength+b.byteLength,_=new ArrayBuffer(this.HEADER_LENGTH+v),S=new Uint8Array(_),T=new DataView(_),j=0;T.setUint8(j++,this.KINDS.push),T.setUint8(j++,p.byteLength),T.setUint8(j++,m.byteLength),T.setUint8(j++,g.byteLength),T.setUint8(j++,b.byteLength),S.set(p,j),j+=p.byteLength,S.set(m,j),j+=m.byteLength,S.set(g,j),j+=g.byteLength,S.set(b,j),j+=b.byteLength;var D=new Uint8Array(_.byteLength+u.byteLength);return D.set(S,0),D.set(new Uint8Array(u),_.byteLength),D.buffer},assertFieldSize(s,n){if(s>255)throw new Error(`unable to convert ${n} to binary: must be less than or equal to 255 bytes, but is ${s} bytes`)},binaryDecode(s){let n=new DataView(s),r=n.getUint8(0),l=new TextDecoder;switch(r){case this.KINDS.push:return this.decodePush(s,n,l);case this.KINDS.reply:return this.decodeReply(s,n,l);case this.KINDS.broadcast:return this.decodeBroadcast(s,n,l)}},decodePush(s,n,r){let l=n.getUint8(1),o=n.getUint8(2),u=n.getUint8(3),f=this.HEADER_LENGTH+this.META_LENGTH-1,p=r.decode(s.slice(f,f+l));f=f+l;let m=r.decode(s.slice(f,f+o));f=f+o;let g=r.decode(s.slice(f,f+u));f=f+u;let b=s.slice(f,s.byteLength);return{join_ref:p,ref:null,topic:m,event:g,payload:b}},decodeReply(s,n,r){let l=n.getUint8(1),o=n.getUint8(2),u=n.getUint8(3),f=n.getUint8(4),p=this.HEADER_LENGTH+this.META_LENGTH,m=r.decode(s.slice(p,p+l));p=p+l;let g=r.decode(s.slice(p,p+o));p=p+o;let b=r.decode(s.slice(p,p+u));p=p+u;let v=r.decode(s.slice(p,p+f));p=p+f;let _=s.slice(p,s.byteLength),S={status:v,response:_};return{join_ref:m,ref:g,topic:b,event:Tn.reply,payload:S}},decodeBroadcast(s,n,r){let l=n.getUint8(1),o=n.getUint8(2),u=this.HEADER_LENGTH+2,f=r.decode(s.slice(u,u+l));u=u+l;let p=r.decode(s.slice(u,u+o));u=u+o;let m=s.slice(u,s.byteLength);return{join_ref:null,ref:null,topic:f,event:p,payload:m}}},Wx=class{constructor(s,n={}){this.stateChangeCallbacks={open:[],close:[],error:[],message:[]},this.channels=[],this.sendBuffer=[],this.ref=0,this.fallbackRef=null,this.timeout=n.timeout||Kx,this.transport=n.transport||an.WebSocket||ms,this.conn=void 0,this.primaryPassedHealthCheck=!1,this.longPollFallbackMs=n.longPollFallbackMs,this.fallbackTimer=null;let r=null;try{r=an&&an.sessionStorage}catch{}this.sessionStore=n.sessionStorage||r,this.establishedConnections=0,this.defaultEncoder=dl.encode.bind(dl),this.defaultDecoder=dl.decode.bind(dl),this.closeWasClean=!0,this.disconnecting=!1,this.binaryType=n.binaryType||
+,this.connectClock=1,this.pageHidden=!1,this.encode=void 0,this.decode=void 0,this.transport!==ms?(this.encode=n.encode||this.defaultEncoder,this.decode=n.decode||this.defaultDecoder):(this.encode=this.defaultEncoder,this.decode=this.defaultDecoder);let l=null;vs&&vs.addEventListener&&(vs.addEventListener(
+,o=>{this.conn&&(this.disconnect(),l=this.connectClock)}),vs.addEventListener(
+,o=>{l===this.connectClock&&(l=null,this.connect())}),vs.addEventListener(
+,()=>{document.visibilityState===
+?this.pageHidden=!0:(this.pageHidden=!1,!this.isConnected()&&!this.closeWasClean&&this.teardown(()=>this.connect()))})),this.heartbeatIntervalMs=n.heartbeatIntervalMs||3e4,this.autoSendHeartbeat=n.autoSendHeartbeat??!0,this.heartbeatCallback=n.heartbeatCallback??(()=>{}),this.rejoinAfterMs=o=>n.rejoinAfterMs?n.rejoinAfterMs(o):[1e3,2e3,5e3][o-1]||1e4,this.reconnectAfterMs=o=>n.reconnectAfterMs?n.reconnectAfterMs(o):[10,50,100,150,200,250,500,1e3,2e3][o-1]||5e3,this.logger=n.logger||null,!this.logger&&n.debug&&(this.logger=(o,u,f)=>{console.log(`${o}: ${u}`,f)}),this.longpollerTimeout=n.longpollerTimeout||2e4,this.params=ws(n.params||{}),this.endPoint=`${s}/${Au.websocket}`,this.vsn=n.vsn||Px,this.heartbeatTimeoutTimer=null,this.heartbeatTimer=null,this.heartbeatSentAt=null,this.pendingHeartbeatRef=null,this.reconnectTimer=new Dp(()=>{if(this.pageHidden){this.log(
+),this.teardown();return}this.teardown(async()=>{n.beforeReconnect&&await n.beforeReconnect(),this.connect()})},this.reconnectAfterMs),this.authToken=n.authToken&&ws(n.authToken)}getLongPollTransport(){return ms}replaceTransport(s){this.connectClock++,this.closeWasClean=!0,clearTimeout(this.fallbackTimer),this.reconnectTimer.reset(),this.conn&&(this.conn.close(),this.conn=null),this.transport=s}protocol(){return location.protocol.match(/^https/)?
+}endPointURL(){let s=jl.appendParams(jl.appendParams(this.endPoint,this.params()),{vsn:this.vsn});return s.charAt(0)!==
+?`${this.protocol()}:${s}`:`${this.protocol()}://${location.host}${s}`}disconnect(s,n,r){this.connectClock++,this.disconnecting=!0,this.closeWasClean=!0,clearTimeout(this.fallbackTimer),this.reconnectTimer.reset(),this.teardown(()=>{this.disconnecting=!1,s&&s()},n,r)}connect(s){s&&(console&&console.log(
+),this.params=ws(s)),!(this.conn&&!this.disconnecting)&&(this.longPollFallbackMs&&this.transport!==ms?this.connectWithFallback(ms,this.longPollFallbackMs):this.transportConnect())}log(s,n,r){this.logger&&this.logger(s,n,r)}hasLogger(){return this.logger!==null}onOpen(s){let n=this.makeRef();return this.stateChangeCallbacks.open.push([n,s]),n}onClose(s){let n=this.makeRef();return this.stateChangeCallbacks.close.push([n,s]),n}onError(s){let n=this.makeRef();return this.stateChangeCallbacks.error.push([n,s]),n}onMessage(s){let n=this.makeRef();return this.stateChangeCallbacks.message.push([n,s]),n}onHeartbeat(s){this.heartbeatCallback=s}ping(s){if(!this.isConnected())return!1;let n=this.makeRef(),r=Date.now();this.push({topic:
+,payload:{},ref:n});let l=this.onMessage(o=>{o.ref===n&&(this.off([l]),s(Date.now()-r))});return!0}transportName(s){switch(s){case ms:return
+;default:return s.name}}transportConnect(){this.connectClock++,this.closeWasClean=!1;let s;this.authToken&&(s=[
+,`${Ru}${btoa(this.authToken()).replace(/=/g,
+)}`]),this.conn=new this.transport(this.endPointURL(),s),this.conn.binaryType=this.binaryType,this.conn.timeout=this.longpollerTimeout,this.conn.onopen=()=>this.onConnOpen(),this.conn.onerror=n=>this.onConnError(n),this.conn.onmessage=n=>this.onConnMessage(n),this.conn.onclose=n=>this.onConnClose(n)}getSession(s){return this.sessionStore&&this.sessionStore.getItem(s)}storeSession(s,n){this.sessionStore&&this.sessionStore.setItem(s,n)}connectWithFallback(s,n=2500){clearTimeout(this.fallbackTimer);let r=!1,l=!0,o,u,f=this.transportName(s),p=m=>{this.log(
+,`falling back to ${f}...`,m),this.off([o,u]),l=!1,this.replaceTransport(s),this.transportConnect()};if(this.getSession(`phx:fallback:${f}`))return p(
+);this.fallbackTimer=setTimeout(p,n),u=this.onError(m=>{this.log(
+,m),l&&!r&&(clearTimeout(this.fallbackTimer),p(m))}),this.fallbackRef&&this.off([this.fallbackRef]),this.fallbackRef=this.onOpen(()=>{if(r=!0,!l){let m=this.transportName(s);return this.primaryPassedHealthCheck||this.storeSession(`phx:fallback:${m}`,
+,`established ${m} fallback`)}clearTimeout(this.fallbackTimer),this.fallbackTimer=setTimeout(p,n),this.ping(m=>{this.log(
+,m),this.primaryPassedHealthCheck=!0,clearTimeout(this.fallbackTimer)})}),this.transportConnect()}clearHeartbeats(){clearTimeout(this.heartbeatTimer),clearTimeout(this.heartbeatTimeoutTimer)}onConnOpen(){this.hasLogger()&&this.log(
+,`connected to ${this.endPointURL()}`),this.closeWasClean=!1,this.disconnecting=!1,this.establishedConnections++,this.flushSendBuffer(),this.reconnectTimer.reset(),this.autoSendHeartbeat&&this.resetHeartbeat(),this.triggerStateCallbacks(
+)}heartbeatTimeout(){if(this.pendingHeartbeatRef){this.pendingHeartbeatRef=null,this.heartbeatSentAt=null,this.hasLogger()&&this.log(
+);try{this.heartbeatCallback(
+,s)}this.triggerChanError(new Error(
+)),this.closeWasClean=!1,this.teardown(()=>this.reconnectTimer.scheduleTimeout(),Yx,
+)}}resetHeartbeat(){this.conn&&this.conn.skipHeartbeat||(this.pendingHeartbeatRef=null,this.clearHeartbeats(),this.heartbeatTimer=setTimeout(()=>this.sendHeartbeat(),this.heartbeatIntervalMs))}teardown(s,n,r){if(!this.conn)return s&&s();const l=this.conn;this.waitForBufferDone(l,()=>{n?l.close(n,r||
+,s),this.triggerChanError(s),this.clearHeartbeats(),this.closeWasClean||this.reconnectTimer.scheduleTimeout(),this.triggerStateCallbacks(
+,s)}onConnError(s){this.hasLogger()&&this.log(
+,s);let n=this.transport,r=this.establishedConnections;this.triggerStateCallbacks(
+,s,n,r),(n===this.transport||r>0)&&this.triggerChanError(s)}triggerChanError(s){this.channels.forEach(n=>{n.isErrored()||n.isLeaving()||n.isClosed()||n.trigger(Tn.error,s)})}connectionState(){switch(this.conn&&this.conn.readyState){case sn.connecting:return
+;case sn.closing:return
+}}isConnected(){return this.connectionState()===
+}remove(s){this.off(s.stateChangeRefs),this.channels=this.channels.filter(n=>n!==s)}off(s){for(let n in this.stateChangeCallbacks)this.stateChangeCallbacks[n]=this.stateChangeCallbacks[n].filter(([r])=>s.indexOf(r)===-1)}channel(s,n={}){let r=new Xx(s,n,this);return this.channels.push(r),r}push(s){if(this.hasLogger()){let{topic:n,event:r,payload:l,ref:o,join_ref:u}=s;this.log(
+,`${n} ${r} (${u}, ${o})`,l)}this.isConnected()?this.encode(s,n=>this.conn.send(n)):this.sendBuffer.push(()=>this.encode(s,n=>this.conn.send(n)))}makeRef(){let s=this.ref+1;return s===this.ref?this.ref=0:this.ref=s,this.ref.toString()}sendHeartbeat(){if(!this.isConnected()){try{this.heartbeatCallback(
+,s)}return}if(this.pendingHeartbeatRef){this.heartbeatTimeout();return}this.pendingHeartbeatRef=this.makeRef(),this.heartbeatSentAt=Date.now(),this.push({topic:
+,payload:{},ref:this.pendingHeartbeatRef});try{this.heartbeatCallback(
+,s)}this.heartbeatTimeoutTimer=setTimeout(()=>this.heartbeatTimeout(),this.heartbeatIntervalMs)}flushSendBuffer(){this.isConnected()&&this.sendBuffer.length>0&&(this.sendBuffer.forEach(s=>s()),this.sendBuffer=[])}onConnMessage(s){this.decode(s.data,n=>{let{topic:r,event:l,payload:o,ref:u,join_ref:f}=n;if(u&&u===this.pendingHeartbeatRef){const p=this.heartbeatSentAt?Date.now()-this.heartbeatSentAt:void 0;this.clearHeartbeats();try{this.heartbeatCallback(o.status===
+,p)}catch(m){this.log(
+,m)}this.pendingHeartbeatRef=null,this.heartbeatSentAt=null,this.autoSendHeartbeat&&(this.heartbeatTimer=setTimeout(()=>this.sendHeartbeat(),this.heartbeatIntervalMs))}this.hasLogger()&&this.log(
+}`.trim(),o);for(let p=0;p<this.channels.length;p++){const m=this.channels[p];m.isMember(r,l,o,f)&&m.trigger(l,o,u,f)}this.triggerStateCallbacks(
+,n)})}triggerStateCallbacks(s,...n){try{this.stateChangeCallbacks[s].forEach(([r,l])=>{try{l(...n)}catch(o){this.log(
+,`error in ${s} callback`,o)}})}catch(r){this.log(
+,`error triggering ${s} callbacks`,r)}}leaveOpenTopic(s){let n=this.channels.find(r=>r.topic===s&&(r.isJoined()||r.isJoining()));n&&(this.hasLogger()&&this.log(
+,`leaving duplicate topic 
+`),n.leave())}};class Ar{constructor(n,r){const l=e_(r);this.presence=new Zx(n.getChannel(),l),this.presence.onJoin((o,u,f)=>{const p=Ar.onJoinPayload(o,u,f);n.getChannel().trigger(
+,p)}),this.presence.onLeave((o,u,f)=>{const p=Ar.onLeavePayload(o,u,f);n.getChannel().trigger(
+,p)}),this.presence.onSync(()=>{n.getChannel().trigger(
+})})}get state(){return Ar.transformState(this.presence.state)}static transformState(n){return n=Fx(n),Object.getOwnPropertyNames(n).reduce((r,l)=>{const o=n[l];return r[l]=xl(o),r},{})}static onJoinPayload(n,r,l){const o=Sg(r),u=xl(l);return{event:
+,key:n,currentPresences:o,newPresences:u}}static onLeavePayload(n,r,l){const o=Sg(r),u=xl(l);return{event:
+)return new Error(s);if(s&&typeof s==
+){const n=s;if(typeof n.code==
+){const r=typeof n.reason==
+&&n.reason?` (${n.reason})`:
+;return new Error(`socket closed: ${n.code}${r}`,{cause:s})}return new Error(
+,{cause:s})}return new Error(
+)}class a_{constructor(n,r,l){const o=s_(l);this.channel=n.getSocket().channel(r,o),this.socket=n}get state(){return this.channel.state}set state(n){this.channel.state=n}get joinedOnce(){return this.channel.joinedOnce}get joinPush(){return this.channel.joinPush}get rejoinTimer(){return this.channel.rejoinTimer}on(n,r){return this.channel.on(n,r)}off(n,r){this.channel.off(n,r)}subscribe(n){return this.channel.join(n)}unsubscribe(n){return this.channel.leave(n)}teardown(){this.channel.teardown()}onClose(n){this.channel.onClose(n)}onError(n){return this.channel.onError(n)}push(n,r,l){let o;try{o=this.channel.push(n,r,l)}catch{throw new Error(`tried to push '${n}' to '${this.channel.topic}' before joining. Use channel.subscribe() before pushing events`)}if(this.channel.pushBuffer.length>Ux){const u=this.channel.pushBuffer.shift();u.cancelTimeout(),this.socket.log(
+,enabled:!1},private:!1},s.config)}}const r_=/[,()
+Realtime `in` filter requires at least one value.
+mismatch between server and client bindings for postgres changes
+Payload is required for httpSend()
+httpSend() requires Realtime server v2.97.0 or newer; the endpoint returned 404. Update your Supabase CLI to a recent version, or upgrade the Realtime server in your self-hosted setup. See https://github.com/supabase/supabase-js/blob/master/packages/core/realtime-js/migrations/httpsend-server-version.md
+Realtime send() is automatically falling back to REST API. This behavior will be deprecated in the future. Please use httpSend() explicitly for REST delivery.
+cannot copy bindings into joined channel
+API key is required to connect to Realtime
+no channels remaining, scheduling disconnect
+disconnecting immediately - no channels
+deferred disconnect fired - no channels, disconnecting
+pending disconnect cancelled - channel activity detected
+Error fetching access token from callback
+error waiting for auth on connect
+starting default worker
+Web Worker is not supported
+@babel/helpers - typeof
+@@toPrimitive must return a primitive value.
+text/plain;charset=UTF-8
+No token returned by API
+Invalid bucket name: File, folder, and bucket names must follow AWS object key naming guidelines and should avoid the use of any other characters.
+Vector batch size must be between 1 and 500 items
+segmentCount must be between 1 and 16
+Keys batch size must be between 1 and 500 items
+http://localhost:9999
+2024-01-01T00:00:00.0Z
+Auth session missing!
+Auth session or user missing
+PKCE code verifier not found in storage. This can happen if the auth flow was initiated in a different browser or device, or if the storage was cleared. For SSR frameworks (Next.js, SvelteKit, etc.), use @supabase/ssr on both the server and client to store the code verifier in cookies.
+Refresh result discarded: session state changed mid-flight (e.g., concurrent signOut)
+${String.fromCharCode(s)}
+Invalid UTF-8 sequence
+Invalid JWT structure
+JWT not in base64url format
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~
+WebCrypto API is not supported. Code challenge method will default to use plain instead of sha256.
+@supabase/auth-js: Expected parameter to be UUID but is not
+@supabase/auth-js: the passkey API is experimental and disabled by default. Enable it by passing `auth: { experimental: { passkey: true } }` to createClient (or to the GoTrueClient constructor).
+Symbol(Symbol.toPrimitive)
+Symbol(Symbol.toStringTag)
+Symbol(util.inspect.custom)
+Symbol(nodejs.util.inspect.custom)
+Using the user object as returned from supabase.auth.getSession() or from some supabase.auth.onAuthStateChange() events could be insecure! This value comes directly from the storage medium (usually cookies on the server) and may not be authentic. Use supabase.auth.getUser() instead which authenticates the data by contacting the Supabase Auth server.
+application/json;charset=UTF-8
+options was missing required publicKey property
+Registration ceremony was sent an abort signal
+Discoverable credentials were required but no available authenticator supported it
+User verification was required during automatic registration but it could not be performed
+User verification was required but no available authenticator supported it
+The authenticator was previously registered
+No available authenticator supported any of the specified pubKeyCredParams algorithms
+User ID was not between 1 and 64 characters
+The authenticator was unable to process the specified options, or could not create a new credential
+a Non-Webauthn related error has occurred
+Authentication ceremony was sent an abort signal
+The authenticator was unable to process the specified options, or could not create a new assertion signature
+Cancelling existing WebAuthn API call for new one
+Manually cancelling existing WebAuthn API call
+Credential creation options are required
+Credential request options are required
+Browser returned unexpected credential type
+Empty credential response
+Unexpected error in challenge
+rpId is required for WebAuthn authentication
+Browser does not support WebAuthn
+Unexpected error in authenticate
+rpId is required for WebAuthn registration
+Unexpected error in register
+Failed to create a new BroadcastChannel, multi-tab state changes will not be available
+received broadcast notification from other tab or client
+error detecting session from URL
+detected session in URL
+Unexpected error during initialization
+You must provide either an email or phone number and a password
+@supabase/auth-js: No compatible Ethereum wallet interface on the window object (window.ethereum) detected. Make sure the user already has a wallet installed and connected for this app. Prefer passing the wallet interface object directly to signInWithWeb3({ chain: 'ethereum', wallet: resolvedUserWallet }) instead.
+@supabase/auth-js: Both wallet and url must be specified in non-browser environments.
+@supabase/auth-js: Wallet method eth_requestAccounts is missing or invalid
+@supabase/auth-js: No accounts available. Please ensure the wallet is connected.
+@supabase/auth-js: No compatible Solana wallet interface on the window object (window.solana) detected. Make sure the user already has a wallet installed and connected for this app. Prefer passing the wallet interface object directly to signInWithWeb3({ chain: 'solana', wallet: resolvedUserWallet }) instead.
+@supabase/auth-js: Wallet method signIn() returned unrecognized value
+@supabase/auth-js: Wallet method signIn() API returned object without signedMessage and signature fields
+@supabase/auth-js: Wallet does not have a compatible signMessage() and publicKey.toBase58() API
+@supabase/auth-js: Wallet signMessage() API returned an recognized value
+You must provide either an email or phone number.
+An error occurred on token verification.
+You must provide either an email or phone number and a type
+lock acquired for storage key
+lock released for storage key
+used outside of an acquired lock!
+session from storage is not valid
+Error in URL with unspecified error_description
+Not a valid PKCE flow url.
+Not a valid implicit grant flow url.
+No session defined in URL
+@supabase/gotrue-js: Session as retrieved from URL was issued over 120s ago, URL could be stale
+@supabase/gotrue-js: Session as retrieved from URL was issued in the future? Check the device clock for skew
+#_getSessionFromURL()
+clearing window.location.hash
+state change callback with id removed
+registered callback with id
+#_refreshAccessToken()
+#_handleProviderSignIn()
+#_recoverAndRefresh()
+refresh discarded by commit guard
+could not get user data, skipping SIGNED_IN notification
+Error getting user data:
+error getting user data, skipping SIGNED_IN notification
+returning cached failure (cooldown active)
+commit guard: storage changed since refresh started, discarding rotated tokens
+commit guard (post-save): _removeSession ran during _saveSession, undoing write
+proactive refresh failed, access token still valid — preserving session
+#_removeVisibilityChangedCallback()
+removing visibilitychange callback failed
+#_autoRefreshTokenTick()
+Auto refresh tick failed with error. This is likely a transient error.
+auto refresh token tick lock not available
+refresh already in flight, skipping
+#_handleVisibilityChange()
+#visibilityChangedCallback
+acquired the lock to recover the session, but the browser visibilityState is no longer visible, aborting
+visibilityState is no longer visible, skipping recovery
+JWT validation failed
+Invalid JWT signature
+WebAuthn ceremony failed
+@supabase/supabase-js: Unrecognized Supabase API key format. The client will proceed and send this key as-is; if you see authentication errors you may need to upgrade @supabase/supabase-js to a version that recognizes this key type.
+supabaseUrl is required.
+Invalid supabaseUrl: Must be a valid HTTP or HTTPS URL.
+Invalid supabaseUrl: Provided URL is malformed.
+supabaseKey is required.
+Failed to set initial Realtime auth token:
+⚠️  Node.js 20 and below are deprecated and will no longer be supported in future versions of @supabase/supabase-js. Please upgrade to Node.js 22 or later. For more information, visit: https://github.com/orgs/supabase/discussions/45715
+https://mock.supabase.co
+[AI Studio] Supabase not connected — missing environment variables
+http://www.w3.org/2000/svg
+m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526
+M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16
+M14 21v-3a2 2 0 0 0-4 0v3
+M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2
+M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16
+M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2
+M3 3v16a2 2 0 0 0 2 2h16
+M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z
+M21.21 15.89A10 10 0 1 1 8 2.83
+M21.801 10A10 10 0 1 1 17 3.335
+M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3
+M3 5V19A9 3 0 0 0 21 19V5
+M3 12A9 3 0 0 0 21 12
+M19 6a7.7 7.7 0 0 0-5.2-2A7.9 7.9 0 0 0 6 12c0 4.4 3.5 8 7.8 8 2 0 3.8-.8 5.2-2
+M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6
+M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z
+M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z
+M14 2v4a2 2 0 0 0 2 2h4
+M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z
+M6 12.5V16a6 3 0 0 0 12 0v-3.5
+M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20
+M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8
+M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z
+M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z
+M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z
+M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12
+M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71
+M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71
+M21 12a9 9 0 1 1-6.219-8.56
+M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0
+M19 10v2a7 7 0 0 1-14 0v-2
+M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3
+M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2
+M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z
+M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z
+M21 16h-3a2 2 0 0 0-2 2v3
+M12 7v3a2 2 0 0 1-2 2H7
+M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z
+M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8
+M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8
+M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16
+M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z
+M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7
+M7 3v4a1 1 0 0 0 1 1h7
+M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z
+m21.854 2.147-10.94 10.939
+M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915
+M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z
+M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6
+M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2
+m22 7-8.5 8.5-5-5L2 17
+m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3
+M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2
+M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14
+M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2
+M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2
+M16 3.128a4 4 0 0 1 0 7.744
+M22 21v-2a4 4 0 0 0-3-3.87
+m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5
+M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z
+M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z
+Error submitting form:
+Er is iets misgegaan. Probeer het later opnieuw.
+The Operating System for the Sustainable Aftermarket
+Unifying Garages, Networks, and Wholesalers. We turn compliance data into profit, sustainability into strategy, and chaos into clarity.
+Explore Ecosystem Solutions
+Empowering the entire Dutch automotive chain: From Bay to Boardroom.
+150+ Partners Connected
+Select your position in the ecosystem
+Operational Excellence (Garage Level)
+Strategic Leadership (Network Level)
+Association (BOVAG/RAI)
+Choose a different role
+One Platform, Four Pillars of Value
+How we drive the industry forward aligned with Dutch goals.
+Automated scanning for MIA/Vamil, SEBA, and SLIM. Don't leave government money on the table.
+VSME & CSRD reporting made easy. Track CO2, waste, and circularity for bank loans and compliance.
+Operational Efficiency
+Digital tools for mechanics and warehouses. Reduce error rates and logistics losses (Cores).
+Strategic Intelligence
+Real-time benchmarking and trend analysis for networks and associations to lead the market.
+Market Intelligence & Regulatory Updates
+Stay ahead of Dutch laws, EU Directives, and Tech Trends.
+Loading latest updates...
+No news available at the moment.
+The Path to a Future-Proof Business
+Whether you fix cars or manage a network, here is how we upgrade you.
+Link your DMS or purchasing data. We scan for hidden opportunities (Money/Efficiency).
+AI compares your performance against the market. Identify gaps in ESG or Profit.
+Actionable tools: Auto-generate ESG reports, apply for subsidies, or train staff.
+Showcase your 'Green Score' to customers and banks. Unlock better financing.
+Request a tailored demo for your specific role.
+Company / Organization
+Send me the 'Aftermarket 2030' whitepaper.
+Thank you. Redirecting to tools...
+© 2026 Demandio Netherlands. Empowering the Transition.
+Het Besturingssysteem voor de Duurzame Aftermarket
+Verenigt Garages, Netwerken en Grossiers. Wij zetten compliance data om in winst, duurzaamheid in strategie, en chaos in inzicht.
+Ontdek Ecosysteem Oplossingen
+€2.4M+ Waarde Gecreëerd
+150+ Partners Aangesloten
+Kies uw positie in het ecosysteem
+Operationele Excellentie (Garage Niveau)
+Strategisch Leiderschap (Netwerk Niveau)
+Branchevereniging (BOVAG)
+Grossier / Distributeur
+Uw Digitale Gereedschapskist
+Klaar voor optimalisatie?
+Eén Platform, Vier Waardepijlers
+Hoe wij de industrie vooruit helpen in lijn met Nederlandse doelen.
+Automatische scan voor MIA/Vamil, SEBA en SLIM. Laat geen overheidsgeld liggen.
+VSME & CSRD rapportage eenvoudig gemaakt. Volg CO2, afval en circulariteit voor bankleningen.
+Operationele Efficiëntie
+Digitale tools voor monteurs en magazijn. Verminder fouten en logistieke verliezen (Cores).
+Strategische Intelligentie
+Real-time benchmarking en trendanalyse voor netwerken om de markt te leiden.
+Marktintelligentie & Regelgeving
+Blijf voor op Nederlandse wetten, EU-richtlijnen en tech trends.
+Laatste updates laden...
+Geen nieuws beschikbaar op dit moment.
+Het Pad naar een Toekomstbestendig Bedrijf
+Of u nu auto's repareert of een netwerk beheert, zo upgraden wij u.
+Koppel uw DMS of inkoopdata. Wij scannen op verborgen kansen (Geld/Efficiëntie).
+Analyseer & Benchmark
+AI vergelijkt uw prestaties met de markt. Identificeer gaten in ESG of Winst.
+Optimaliseer & Voldoe
+Actiegerichte tools: Genereer ESG-rapporten, vraag subsidies aan of train personeel.
+Toon uw 'Groene Score' aan klanten en banken. Ontgrendel betere financiering.
+Sluit aan bij het Ecosysteem
+Vraag een demo op maat voor uw specifieke rol in de aftermarket.
+Bedrijfsnaam / Organisatie
+Anders (specificeer a.u.b.)
+Stuur mij de whitepaper 'Aftermarket 2030'.
+Bedankt. U wordt doorgestuurd naar de tools...
+© 2026 Demandio Nederland. Empowering the Transition.
+w-8 h-8 text-yellow-500
+Collect money left on the table.
+Geld van tafel rapen.
+Scans monthly purchases for eligibility. Notification: 'You qualify for €2000 subsidy, click to claim'.
+Scant maandelijkse aankopen. Melding: 'U komt in aanmerking voor €2000 subsidie, klik om te claimen'.
+w-8 h-8 text-green-500
+Compliance Gezondheid
+Fear of fines and shutdowns.
+Angst voor boetes en sluiting.
+Visual dashboard for permits, licenses (APK), and insurance status. Stop worrying about fines.
+Visueel dashboard voor vergunningen, licenties (APK) en verzekeringen.
+w-8 h-8 text-blue-500
+Bank loan paperwork headaches.
+Hoofdpijn van bankpapieren.
+One-click PDF generation of energy and purchase data for banks or leasing companies.
+Genereer met één klik een PDF van energie- en inkoopdata voor banken of leasemaatschappijen.
+w-8 h-8 text-purple-500
+Guessing which repair makes money.
+Gokken welke reparatie geld oplevert.
+See net profit per bay or mechanic. Data-driven decisions to cut low-margin work.
+Zie nettowinst per brug of monteur. Datagestuurde beslissingen om onrendabel werk te schrappen.
+w-8 h-8 text-blue-600
+Winning customer trust instantly.
+Direct klantvertrouwen winnen.
+Send a 15s mechanic video to WhatsApp with a price and 'Approve' button.
+Stuur een 15s video naar WhatsApp met prijs en 'Akkoord' knop. Verhoog upsell.
+w-8 h-8 text-indigo-600
+Lease portal complexity.
+Complexiteit van leaseportalen.
+Hides ROB-Net complexity. Tracks approval status in real-time.
+Verbergt ROB-Net complexiteit. Volgt goedkeuringsstatus in realtime.
+w-8 h-8 text-green-600
+Customer loyalty retention.
+Beautiful report for the client: 'You saved 50kg CO2 by repairing'.
+Mooi rapport voor de klant: 'U heeft 50kg CO2 bespaard'. Een krachtige marketingtool.
+w-8 h-8 text-orange-500
+Explaining technical needs.
+Technische noodzaak uitleggen.
+Quick simplified technical data to explain why a part needs replacement.
+Snelle vereenvoudigde technische data om uit te leggen waarom een onderdeel vervangen moet worden.
+Typing with greasy hands.
+Typen met vette handen.
+Record repair notes by voice. AI converts it to technical text.
+Spreek reparatienotities in. AI zet het om naar technische tekst in het dossier.
+Just-in-Time Learning
+Breaking expensive parts.
+Dure onderdelen breken.
+Scan QR on car/part to watch a 3-min specific install video.
+Scan QR voor een specifieke 3-min installatievideo. Voorkom fouten.
+Stuck on complex issues.
+Vastlopen op complexe problemen.
+Help button opens camera. Remote expert draws on screen to guide you.
+Hulpknop opent camera. Expert tekent op scherm om u te begeleiden.
+Forgetting steps during APK.
+Stappen vergeten tijdens APK.
+Digital checklist with large touch buttons. Faster work.
+Digitale checklist met grote aanraakknoppen. Sneller werken, geen vergeten bouten.
+Losing money on returns.
+Geld verliezen op retouren.
+Dashboard turns red: 'Return Part X by tomorrow or lose €50'.
+Dashboard wordt rood: 'Stuur Onderdeel X morgen terug of verlies €50'. Stop inkomstenlekkage.
+Wrong parts delivered.
+Verkeerde onderdelen geleverd.
+Scan barcode upon arrival. Instant beep if it doesn't match the order.
+Scan barcode bij aankomst. Directe piep als het niet matcht. Verminder stiltstand.
+w-8 h-8 text-orange-600
+Lost tires in warehouse.
+Banden kwijt in magazijn.
+Visual map showing exact location of customer tires + alerts.
+Visuele kaart met exacte locatie van klantbanden + meldingen voor versleten banden.
+Manual data entry hate.
+Haat aan handmatige invoer.
+Connects all operations (parts, hours) to SnelStart/Exact.
+Verbindt alle operaties met SnelStart/Exact. Geen handmatige invoer meer.
+Environmental audit stress.
+Stress voor milieu-audit.
+Digital archive of all disposal receipts. Always Audit Ready.
+Digitaal archief van alle afvoerbewijzen. Altijd Audit Ready voor inspecteurs.
+w-8 h-8 text-purple-600
+Ontbrekende facturen.
+Auto-match LKQ purchase invoices with parts used on customer cars.
+Match automatisch LKQ-inkoopfacturen met gebruikte onderdelen. Nul lekkage.
+Network Subsidy Engine
+Netwerk Subsidie Motor
+Central dashboard showing '50 garages eligible for SLIM'. Bulk application tools.
+Centraal dashboard toont '50 garages in aanmerking voor SLIM'. Bulk aanvraag tools.
+w-8 h-8 text-teal-600
+Manual quality checks
+Handmatige kwaliteitscontroles
+Auto-scoring of garages based on recycling and training data.
+Auto-scoring van garages op basis van recycling en training data. Geen inspecteur nodig.
+Brand differentiation
+Aggregate circularity data for national TV campaigns.
+Verzamel circulariteitsdata voor TV campagnes: 'Ons netwerk stoot 30% minder CO2 uit'.
+Performance Benchmark
+Underperforming locations
+Slecht presterende locaties
+Compare garage energy/waste data against network average to offer specific advice.
+Vergelijk energie/afval data met netwerk gemiddelde voor specifiek advies.
+Industry Pulse Report
+Industrie Puls Rapport
+Real-time anonymous data from the market floor for negotiations.
+Real-time anonieme data van de werkvloer voor onderhandelingen in Den Haag.
+Digital checklists (ZE Zones, GDPR) branded for members to pre-check before inspections.
+Digitale checklists (ZE Zones, AVG) voor leden om te checken voor inspectie.
+Analyze common DTCs (errors) to identify exact training needs for the industry.
+Analyseer veelvoorkomende foutcodes om trainingsbehoeften te identificeren.
+Smart Core Management
+API connection triggers reminder to garage: 'New part sold, return old core now'.
+API-koppeling stuurt herinnering: 'Nieuw onderdeel verkocht, stuur oude retour'.
+Automated collection of carbon footprint data from garage customers for your annual report.
+Geautomatiseerde verzameling van CO2-data van klanten voor uw jaarverslag.
+Green Parts Gamification
+Groene Onderdelen Spel
+Verkoop reman onderdelen
+Points system: 'Buying this Reman alternator boosts your Green Score by 5 points'.
+Puntensysteem: 'Koop deze Reman dynamo en verhoog uw Groene Score met 5'.
+min-h-screen bg-gray-50 font-sans text-gray-800
+pt-24 pb-12 md:pt-32 md:pb-20 bg-slate-900 text-white relative overflow-hidden
+absolute top-0 right-0 w-2/3 h-full bg-blue-900 opacity-20 transform -skew-x-12 translate-x-32
+absolute bottom-0 left-0 w-96 h-96 bg-blue-600 opacity-10 rounded-full blur-3xl
+max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center
+text-3xl md:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 leading-tight max-w-5xl mx-auto
+text-lg md:text-xl text-blue-100 max-w-3xl mx-auto mb-10 font-light leading-relaxed
+flex justify-center mb-16
+bg-green-500 hover:bg-green-400 text-slate-900 text-lg font-bold py-4 px-8 rounded-full shadow-lg transform hover:scale-105 transition-all flex items-center gap-3
+ml-4 bg-white/10 hover:bg-white/20 text-white border border-white/20 text-lg font-bold py-4 px-8 rounded-full shadow-lg transition-all flex items-center gap-3
+border-t border-white/10 pt-8 mt-8
+flex flex-col md:flex-row justify-between items-center gap-8 text-blue-200 text-sm font-semibold max-w-4xl mx-auto text-center md:text-left
+flex items-center justify-center md:justify-start gap-2
+w-5 h-5 text-green-400
+w-5 h-5 text-blue-400
+w-5 h-5 text-yellow-400
+py-20 bg-gray-50 border-t border-gray-200
+max-w-7xl mx-auto px-4 sm:px-6 lg:px-8
+text-3xl font-bold text-gray-900 tracking-tight
+flex items-center gap-4 mb-6
+h-px bg-gray-300 flex-grow
+text-lg font-bold text-gray-500 uppercase tracking-widest
+grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4
+border-blue-600 text-blue-900 shadow-md scale-105 z-10 ring-2 ring-blue-100
+border-gray-100 text-gray-600 hover:border-blue-200
+h-px bg-indigo-200 flex-grow
+text-lg font-bold text-indigo-500 uppercase tracking-widest
+grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto
+border-indigo-600 text-indigo-900 shadow-md scale-105 z-10 ring-2 ring-indigo-100
+border-indigo-50 text-gray-600 hover:border-indigo-300
+max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20
+flex justify-between items-end mb-10
+text-3xl font-bold text-gray-900
+text-gray-500 hover:text-blue-600 text-sm mt-2 flex items-center font-medium
+grid md:grid-cols-2 lg:grid-cols-4 gap-8
+bg-gray-50 rounded-2xl shadow-sm border border-gray-200 hover:shadow-xl hover:border-blue-200 transition-all p-8 flex flex-col h-full group
+flex justify-between items-start mb-6
+bg-white w-16 h-16 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform shadow-sm
+inline-block bg-blue-100 text-blue-800 text-xs font-bold px-3 py-1 rounded-full
+text-xl font-bold text-gray-900 mb-2
+mb-4 bg-red-50 p-3 rounded-lg border border-red-100
+text-xs text-red-800 font-bold uppercase mb-1
+text-sm text-red-900 italic
+text-gray-600 leading-relaxed flex-grow
+mt-6 pt-6 border-t border-gray-200
+w-full flex items-center justify-center gap-2 text-blue-600 font-bold hover:bg-blue-50 py-3 rounded-lg transition
+py-20 bg-white border-gray-200
+text-3xl font-bold text-gray-900 mb-4
+text-xl text-gray-600 max-w-3xl mx-auto
+bg-gray-50 p-8 rounded-2xl hover:shadow-lg transition border border-gray-100
+w-14 h-14 bg-green-100 rounded-xl flex items-center justify-center mb-6
+text-xl font-bold text-gray-900 mb-3
+text-gray-600 leading-relaxed
+w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6
+w-14 h-14 bg-purple-100 rounded-xl flex items-center justify-center mb-6
+w-14 h-14 bg-indigo-100 rounded-xl flex items-center justify-center mb-6
+text-3xl font-bold text-gray-900 mb-2
+text-center py-10 flex flex-col items-center
+w-8 h-8 animate-spin text-blue-600 mb-2
+grid md:grid-cols-3 gap-8
+bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition flex flex-col h-full animate-fade-in
+flex justify-between items-start mb-4
+text-xs font-bold bg-blue-100 text-blue-800 px-2 py-1 rounded
+text-xs text-gray-400
+font-bold text-lg text-gray-900 mb-2
+text-gray-600 text-sm flex-grow mb-4 line-clamp-3
+text-blue-600 text-sm font-bold flex items-center gap-1 hover:underline mt-auto
+text-blue-600 font-bold hover:underline
+py-24 bg-blue-900 text-white
+text-3xl md:text-4xl font-extrabold mb-4
+text-xl text-blue-200
+grid grid-cols-1 md:grid-cols-4 gap-8
+bg-blue-800/50 p-6 rounded-xl border border-blue-700 hover:bg-blue-800 transition relative
+absolute -top-4 -left-4 bg-green-500 w-10 h-10 rounded-full flex items-center justify-center font-bold text-blue-900
+w-8 h-8 text-blue-300 mb-4
+text-xl font-bold mb-2
+text-blue-200 text-sm
+bg-green-500 hover:bg-green-400 text-blue-900 font-bold py-4 px-10 rounded-full shadow-lg transform hover:scale-105 transition-all flex items-center gap-2 mx-auto
+bg-white py-20 border-t border-gray-200
+max-w-xl mx-auto px-4
+bg-white rounded-2xl shadow-xl p-8 md:p-10 border border-gray-100
+text-center py-10 animate-fade-in
+w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6
+w-10 h-10 text-green-600
+text-2xl font-bold text-gray-900 mb-2
+w-6 h-6 animate-spin text-gray-400 mx-auto mt-4
+block text-sm font-medium text-gray-700 mb-1
+absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none
+h-5 w-5 text-gray-400
+w-full pl-10 pr-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 outline-none transition bg-gray-50
+w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 outline-none transition bg-gray-50
+grid grid-cols-2 gap-4
+w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 outline-none transition bg-white
+flex items-start gap-3 mt-4
+flex items-center h-5
+focus:ring-blue-500 w-4 h-4 text-blue-600 border-gray-300 rounded
+font-medium text-gray-700
+opacity-75 cursor-not-allowed
+bg-slate-900 text-slate-400 py-12 border-t border-slate-800
+grid grid-cols-1 md:grid-cols-3 gap-8 mb-8
+flex items-center gap-2 mb-4
+text-xl font-bold text-white
+text-sm leading-relaxed max-w-xs mb-6
+Empowering the Dutch aftermarket with data-driven sustainability and profitability tools.
+Versterking van de Nederlandse aftermarket met datagestuurde duurzaamheids- en winstgevendheidstools.
+flex items-center gap-2 bg-slate-800 w-fit px-3 py-1.5 rounded-full border border-slate-700 hover:bg-slate-700 transition cursor-pointer group
+w-4 h-4 text-green-500 group-hover:text-green-400
+text-xs font-semibold text-slate-300 group-hover:text-white
+Hosted in EU • GDPR Compliant
+Gehost in EU • AVG Proof
+text-white font-bold mb-4
+flex items-start gap-3
+w-5 h-5 text-blue-500 shrink-0
+flex items-center gap-3
+mailto:mikehasanzade@gmail.com
+hover:text-white transition
+mikehasanzade@gmail.com
+https://www.linkedin.com/company/demandio-cloud
+border-t border-slate-800 pt-8 text-center text-sm
+Hydrogen Infrastructure Plan 2026
+Waterstof Infrastructuur Plan 2026
+The Dutch government has greenlit the 'H2-Mobility' subsidy for independent workshops.
+De Nederlandse overheid heeft groen licht gegeven voor de 'H2-Mobiliteit' subsidie.
+Real-time alerts on subsidies and automotive regulations.
+Real-time alerts over subsidies en automotive regelgeving.
+min-h-screen flex flex-col bg-slate-50 font-sans text-slate-800
+flex-grow pt-12 pb-20 max-w-7xl mx-auto px-4 w-full
+mb-16 animate-fade-in
+text-4xl md:text-5xl font-black mb-4 tracking-tight
+text-slate-400 font-medium text-lg
+text-center py-20 text-slate-400
+w-8 h-8 animate-spin text-blue-600 mx-auto mb-2
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8
+block animate-fade-in
+bg-white p-8 rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all h-full flex flex-col
+text-[10px] font-black uppercase text-blue-600 tracking-widest mb-4 block
+text-xl font-extrabold mb-4 leading-tight text-slate-900
+text-slate-400 text-sm leading-relaxed mb-8 line-clamp-3 flex-grow
+flex items-center justify-between pt-6 border-t border-slate-50 mt-auto
+text-[10px] font-black text-slate-300 uppercase
+text-blue-600 font-black text-[10px] uppercase flex items-center gap-1
+flex justify-center border-t border-slate-100 pt-12 mt-12
+flex items-center gap-3 px-8 py-4 bg-white border border-slate-200 rounded-2xl font-bold text-slate-600 hover:bg-slate-50 hover:text-blue-600 transition shadow-sm
+What is your priority today?
+Identify subsidies and financial leaks.
+Generate sustainability reports for banks/partners.
+First, let's verify your digital readiness.
+Do you have eHerkenning Level 3 (EH3)?
+You'll need this for RVO. We can help you get it.
+Timing is everything for fiscal benefits.
+Any significant investments (Equipment/Training) in the last 3 months?
+What is your current focus?
+Electrification (EV Tools/Infra)
+Logistics (Zero Emission Fleet)
+Energy (Heat pumps/Solar)
+Human Capital (Skills)
+Based on your profile, you can unlock:
+Fiscal Benefit (MIA/Vamil)
+Tax relief for environmentally friendly assets.
+Direct subsidy for e-vans.
+Learning Grant (SLIM)
+Budget for staff development.
+Don't let this expire.
+Create Compliance Report
+Saving to database...
+Report Saved Successfully!
+Wat is uw prioriteit vandaag?
+Identificeer subsidies en financiële lekken.
+Genereer duurzaamheidsrapporten voor banken/partners.
+Laten we eerst uw digitale gereedheid verifiëren.
+Heeft u eHerkenning niveau 3 (EH3)?
+U heeft dit nodig voor RVO. Wij kunnen helpen bij de aanvraag.
+Timing is alles voor fiscale voordelen.
+Heeft u de afgelopen 3 maanden grote investeringen gedaan (Apparatuur/Training)?
+Waar ligt uw huidige focus?
+Elektrificatie (EV Tools/Infra)
+Logistiek (Zero Emission Vloot)
+Energie (Warmtepomp/Zon)
+Menselijk Kapitaal (Skills)
+Investering > €2.500?
+Op basis van uw profiel kunt u ontgrendelen:
+Fiscaal Voordeel (MIA/Vamil)
+Belastingaftrek voor milieuvriendelijke bedrijfsmiddelen.
+Directe subsidie voor e-bestelauto's.
+Budget voor personeelsontwikkeling en training.
+Laat dit niet verlopen.
+Maak Compliance Rapport
+Spreek met een Expert
+Opslaan in database...
+Rapport Succesvol Opgeslagen!
+Select at least one category.
+Error saving subsidy:
+Error saving data. See console for details.
+min-h-screen bg-slate-50 py-12 px-4 sm:px-6 lg:px-8 font-sans
+max-w-3xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden
+bg-blue-900 px-4 py-4 md:px-8 md:py-6 flex justify-between items-center text-white
+text-xl font-bold flex items-center gap-2
+w-6 h-6 text-green-400
+Demandio Subsidy Finder
+text-sm opacity-80 tracking-wide font-medium
+w-full bg-slate-200 h-2
+bg-green-500 h-2 transition-all duration-500 ease-out
+text-sm text-gray-500 mb-6 hover:text-gray-900 transition flex items-center gap-1 font-medium
+mb-6 flex justify-center
+w-20 h-20 bg-blue-50 rounded-full flex items-center justify-center
+w-10 h-10 text-blue-600
+text-2xl font-extrabold text-center mb-4 text-gray-900
+text-slate-500 text-center mb-8
+bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-100 mb-8 max-w-lg mx-auto
+font-bold text-lg mb-6 text-slate-800 text-center
+w-full text-left px-6 py-4 bg-white border border-slate-200 rounded-xl hover:border-blue-500 hover:shadow-md transition-all flex items-center gap-3 font-semibold text-slate-700
+bg-green-50 p-2 rounded-lg
+w-5 h-5 text-green-500
+w-full text-left px-6 py-4 bg-white border border-slate-200 rounded-xl hover:border-red-500 hover:shadow-md transition-all flex items-center gap-3 font-semibold text-slate-700
+bg-red-50 p-2 rounded-lg
+bg-amber-50 border border-amber-200 p-6 rounded-2xl mb-4 flex gap-4 max-w-lg mx-auto animate-fade-in
+w-6 h-6 text-amber-600 flex-shrink-0
+text-sm font-medium text-amber-800
+text-blue-600 font-bold text-sm mt-3 hover:underline
+w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center
+w-10 h-10 text-orange-600
+text-2xl font-bold text-center mb-4 text-gray-900
+text-gray-600 text-center mb-8
+space-y-4 max-w-lg mx-auto
+font-bold text-lg mb-2 text-gray-900
+w-full text-left px-6 py-4 bg-white border-2 border-gray-100 rounded-xl hover:border-blue-500 hover:bg-blue-50 transition font-medium
+mt-8 flex justify-between
+text-gray-400 hover:text-gray-600
+grid grid-cols-1 gap-4 mb-8
+border-blue-500 bg-blue-50/50
+border-gray-200 hover:border-blue-300
+cursor-pointer p-4 flex items-center gap-3
+w-6 h-6 text-gray-700
+font-semibold text-lg
+ml-auto w-6 h-6 text-blue-600
+px-4 pb-4 pt-0 animate-fade-in
+bg-white p-4 rounded-lg border border-blue-100 shadow-sm mt-2 ml-4 md:ml-12
+text-sm font-bold text-gray-800 mb-2
+bg-blue-600 text-white border-blue-600
+bg-gray-50 border-gray-200 hover:bg-gray-100
+border-orange-500 bg-orange-50/50
+border-gray-200 hover:border-orange-300
+ml-auto w-6 h-6 text-orange-600
+bg-white p-4 rounded-lg border border-orange-100 shadow-sm mt-2 ml-4 md:ml-12 space-y-4
+bg-orange-500 text-white border-orange-500
+border-green-500 bg-green-50/50
+border-gray-200 hover:border-green-300
+ml-auto w-6 h-6 text-green-600
+border-purple-500 bg-purple-50/50
+border-gray-200 hover:border-purple-300
+ml-auto w-6 h-6 text-purple-600
+bg-white p-4 rounded-lg border border-purple-100 shadow-sm mt-2 ml-4 md:ml-12
+bg-purple-600 text-white border-purple-600
+flex justify-between items-center
+bg-blue-900 text-white px-8 py-3 rounded-lg font-bold hover:bg-blue-800 transition shadow-lg
+text-3xl font-extrabold text-gray-900 mb-3
+bg-white border text-left border-green-500 p-6 rounded-2xl shadow-md relative overflow-hidden group hover:shadow-xl transition-all
+absolute top-0 right-0 bg-green-500 text-white text-[10px] uppercase font-black px-4 py-1.5 rounded-bl-xl tracking-widest
+text-xl font-extrabold text-slate-900 mb-2 flex items-center gap-2
+text-green-500 w-5 h-5
+text-slate-500 font-medium text-sm leading-relaxed
+bg-slate-50 p-8 rounded-2xl text-center border border-slate-200 font-medium text-slate-500
+Based on inputs, no specific standard subsidies match, but contact us for a custom check.
+w-full bg-green-500 text-white px-8 py-4 rounded-xl font-bold hover:bg-green-600 transition shadow-lg text-lg transform hover:-translate-y-0.5
+Claim Opportunities →
+animate-fade-in text-center mt-4
+w-24 h-24 bg-green-50 rounded-full flex items-center justify-center mx-auto mb-6
+w-12 h-12 text-green-500
+text-slate-500 mb-10 text-lg
+bg-green-50 text-green-700 p-4 rounded-xl mb-8 font-bold border border-green-100 flex items-center justify-center gap-2
+grid gap-4 max-w-sm mx-auto
+flex items-center justify-center gap-3 bg-blue-900 text-white p-4 rounded-xl font-bold hover:bg-blue-800 transition shadow-md w-full
+flex items-center justify-center gap-3 bg-white text-blue-900 border-2 border-blue-900 p-4 rounded-xl font-bold hover:bg-blue-50 transition w-full
+flex items-center justify-center gap-3 bg-slate-100 text-slate-700 p-4 rounded-xl font-bold hover:bg-slate-200 transition w-full
+mt-12 pt-8 border-t border-slate-100
+text-sm font-medium text-slate-400 hover:text-slate-600 transition
+Since you are listed, this VSME tool is not sufficient. Please use ESRS LSME standards.
+Installation of LED lighting and consolidation of shipments to reduce CO2 per delivery.
+Physical risk: Heat (Low).
+HSE committee reports to Board.
+Scope 1 -50% by 2030.
+Error saving report. Check console.
+min-h-screen bg-slate-50 py-12 px-4 font-sans
+max-w-4xl mx-auto bg-white p-4 md:p-10 shadow-2xl rounded-xl
+flex flex-col md:flex-row justify-between items-start md:items-center mb-8 border-b pb-4 gap-4
+text-2xl font-bold text-blue-900
+text-sm font-normal text-gray-500
+flex gap-2 print:hidden flex-wrap
+bg-blue-900 hover:bg-blue-800
+bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition
+bg-gray-200 px-4 py-2 rounded hover:bg-gray-300 transition text-gray-800
+bg-white border text-gray-600 px-4 py-2 rounded hover:bg-gray-50 transition
+bg-green-100 text-green-800 p-3 rounded mb-4 text-center font-bold animate-fade-in
+text-lg font-bold border-b border-gray-300 mb-4 pb-2
+grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm
+col-span-1 sm:col-span-2 mt-2
+Transition Practices:
+bg-gray-50 p-2 rounded mt-1
+grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm
+bg-indigo-50 p-6 rounded-lg border border-indigo-100
+text-lg font-bold text-indigo-900 border-b border-indigo-200 mb-4 pb-2
+Business Partner Module
+col-span-1 sm:col-span-2
+bg-teal-50 p-6 rounded-lg border border-teal-100
+text-lg font-bold text-teal-900 border-b border-teal-200 mb-4 pb-2
+Comprehensive Strategy
+max-w-3xl mx-auto bg-white rounded-xl shadow-xl overflow-hidden
+bg-blue-900 px-6 py-4 flex justify-between items-center text-white
+font-bold flex items-center gap-2
+w-full bg-gray-200 h-1.5
+bg-blue-500 h-1.5 transition-all duration-300
+flex justify-end mb-4
+text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded hover:bg-purple-200 font-bold transition
+🪄 Auto Fill Demo Data
+text-xl font-bold mb-4
+grid grid-cols-1 md:grid-cols-2 gap-4
+border border-slate-200 p-2 rounded outline-none focus:border-blue-500
+col-span-1 md:col-span-2 border border-slate-200 p-2 rounded h-24 outline-none focus:border-blue-500
+Transition Practices (e.g. LED lights)
+animate-fade-in bg-indigo-50 p-4 rounded-lg
+text-xl font-bold mb-4 text-indigo-900
+Business Partners Module
+grid grid-cols-1 gap-4
+border border-slate-200 p-2 rounded h-20 outline-none focus:border-blue-500
+animate-fade-in bg-teal-50 p-4 rounded-lg
+text-xl font-bold mb-4 text-teal-900
+w-full border border-slate-200 p-2 rounded h-32 mb-4 outline-none focus:border-blue-500
+w-full border border-slate-200 p-2 rounded h-32 outline-none focus:border-blue-500
+text-2xl font-bold mb-2 text-slate-900
+All required data has been collected.
+bg-green-600 text-white px-8 py-3 rounded-lg font-bold shadow-lg hover:bg-green-700 transition transform hover:-translate-y-0.5
+flex justify-between mt-8 pt-4 border-t border-slate-100
+text-gray-500 font-semibold hover:text-gray-800 transition py-2 px-4 border rounded hover:bg-slate-50
+bg-blue-900 text-white px-6 py-2 rounded-lg font-bold hover:bg-blue-800 transition shadow-sm
+min-h-screen bg-slate-50 py-12 px-4 font-sans flex items-center justify-center
+max-w-2xl w-full bg-white rounded-xl shadow-xl p-6 md:p-8 border-t-4 border-blue-600
+text-sm text-gray-500 mb-4 hover:text-gray-800 transition flex items-center gap-1
+text-3xl font-extrabold text-gray-900 mb-2
+Determine required reporting modules.
+bg-slate-50 p-6 rounded-xl border border-slate-100
+block font-bold mb-3 text-slate-800
+1. Are you listed on an EU market?
+flex flex-col sm:flex-row gap-4
+flex items-center gap-2 cursor-pointer font-medium
+w-4 h-4 text-blue-600 focus:ring-blue-500 border-gray-300
+text-red-500 text-sm mt-3 font-bold bg-red-50 p-2 rounded inline-block
+⛔ Stop: You require full ESRS LSME.
+w-full border p-3 rounded-lg bg-white outline-none focus:border-blue-500 text-slate-700
+Internal Transparency (Basic)
+Bank / Partner Request (Basic + BP)
+3. Formal Policies & Targets?
+w-4 h-4 text-blue-600 outline-none focus:ring-blue-500 border-gray-300
+opacity-50 cursor-not-allowed transform-none
+min-h-screen bg-slate-50 py-12 px-4 sm:px-6 lg:px-8 font-sans flex items-center justify-center
+text-4xl font-extrabold text-blue-900 mb-2
+text-xl text-gray-500
+grid md:grid-cols-2 gap-8
+bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow border-2 border-transparent hover:border-green-400 group cursor-pointer
+bg-green-50 p-8 flex justify-center
+w-24 h-24 text-green-500 group-hover:scale-110 transition-transform
+text-2xl font-bold text-gray-900 mb-4
+w-full bg-green-500 text-white font-bold py-3 rounded-lg hover:bg-green-600 transition
+bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow border-2 border-transparent hover:border-blue-400 group cursor-pointer
+bg-blue-50 p-8 flex justify-center
+w-24 h-24 text-blue-500 group-hover:scale-110 transition-transform
+w-full bg-blue-600 text-white font-bold py-3 rounded-lg hover:bg-blue-700 transition
+Are you sure you want to delete this article?
+w-64 bg-white border-r border-slate-200 min-h-screen sticky top-0 p-6 flex flex-col shadow-sm
+flex items-center gap-2 mb-10 hover:opacity-80 transition
+bg-blue-900 p-1.5 rounded-lg text-white
+font-black text-slate-900 text-lg tracking-tight
+bg-blue-900 text-white shadow-md
+text-slate-400 hover:text-slate-900
+pt-6 border-t border-slate-100 text-[10px] text-slate-400 font-bold uppercase tracking-widest text-center
+p-8 animate-fade-in-down w-full
+flex justify-between items-center mb-8
+text-3xl font-black text-slate-900
+bg-blue-600 text-white px-6 py-3 rounded-2xl font-bold flex items-center gap-2 hover:bg-blue-700 shadow-lg transition
+bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden
+bg-slate-50/50 text-[10px] font-black uppercase text-slate-400
+divide-y divide-slate-50
+hover:bg-slate-50/50 transition-colors
+font-bold text-slate-900 text-sm
+px-2 py-1 bg-slate-100 rounded text-[10px] font-black uppercase text-slate-500
+px-8 py-5 text-right flex justify-end gap-2
+p-2 text-slate-300 hover:text-blue-600 transition
+p-2 text-slate-300 hover:text-red-500 transition
+px-8 py-10 text-center text-slate-400
+Paste content here...
+p-8 animate-fade-in-down w-full max-w-6xl
+flex justify-between items-center mb-10
+flex items-center gap-2 text-slate-400 font-bold hover:text-slate-900 transition
+bg-blue-900 text-white px-8 py-3 rounded-2xl font-bold flex items-center gap-2 hover:bg-blue-800 transition shadow-lg
+grid grid-cols-1 lg:grid-cols-4 gap-8
+lg:col-span-3 space-y-6
+bg-white p-6 md:p-10 rounded-[2.5rem] border border-slate-200
+flex items-center justify-between mb-8
+flex bg-slate-100 p-1 rounded-xl
+bg-white text-blue-600 shadow-sm
+space-y-6 border-b border-gray-100 pb-2
+block text-[10px] font-black text-slate-400 uppercase tracking-widest mb-1
+w-full p-3 border border-slate-200 rounded-xl outline-none focus:border-blue-500 transition text-xl font-extrabold
+w-full p-3 border border-slate-200 rounded-xl outline-none focus:border-blue-500 transition h-20 text-sm font-medium
+Enter short summary...
+bg-white ql-editor min-h-[400px]
+lg:col-span-1 space-y-6
+bg-white p-6 rounded-3xl border border-slate-200 sticky top-10
+text-xs font-black mb-6 uppercase tracking-widest text-slate-400
+text-[10px] font-black text-slate-400 uppercase block mb-1
+w-full p-2 border border-slate-200 rounded-lg text-sm outline-none focus:border-blue-500
+flex min-h-screen bg-slate-50 font-sans text-slate-800
+flex-grow overflow-y-auto
+text-3xl font-black mb-8 text-slate-900
+px-8 py-5 font-bold text-sm text-slate-900
+px-8 py-5 text-xs text-slate-400
+No subscribers found.
+bg-slate-50 font-sans text-slate-800 min-h-screen
+bg-slate-900 text-white py-16
+max-w-4xl mx-auto px-4 text-center
+text-4xl font-extrabold mb-4
+Last Updated: October 26, 2026
+max-w-4xl mx-auto px-4 py-12
+bg-white rounded-2xl shadow-sm p-8 md:p-12 space-y-8 leading-relaxed
+text-2xl font-bold text-slate-900 mb-4
+ and use our services, including the Subsidy Finder and VSME Reporting tools.
+We process personal data in accordance with the General Data Protection Regulation (GDPR) and applicable Dutch laws.
+The data controller responsible for your information is:
+mt-4 not-italic bg-slate-50 p-4 rounded-lg border border-slate-100
+mailto:mike@demandio.cloud
+text-blue-600 hover:underline
+We collect information you provide directly to us via our online forms and tools:
+list-disc pl-6 mt-4 space-y-2
+ Full name, job role.
+ Work email address, company location (city).
+ Company name, operational data entered into the VSME or Subsidy tools (e.g., turnover, employee count, energy usage).
+ IP address, browser type, and usage data collected automatically for security and analytics.
+4. How We Use Your Data
+We use your data for the following purposes:
+To provide and generate the reports you request (Subsidy Checks, VSME Reports).
+To communicate with you regarding your results or platform updates (if opted-in).
+To improve our digital ecosystem and tools.
+To comply with legal obligations.
+5. Data Storage & Security
+Your data is stored securely within the European Union. We utilize 
+ as our database provider, which is hosted on AWS servers located in Frankfurt, Germany (eu-central-1), ensuring full compliance with EU data sovereignty requirements.
+We implement appropriate technical and organizational measures to protect your personal data against unauthorized access, alteration, disclosure, or destruction.
+We do not sell your personal data. We may share data with:
+ IT and system administration services (e.g., Supabase, Hosting Providers).
+ If required by law or to protect our rights.
+Under the GDPR, you have the right to:
+Access your personal data.
+Request correction of inaccurate data.
+Right to be forgotten
+Object to processing of your data.
+Request restriction of processing.
+To exercise any of these rights, please contact us at 
+bg-slate-900 text-slate-400 py-8 text-center mt-12
+© 2026 Demandio Netherlands. All rights reserved.
+1. Agreement to Terms
+By accessing the Site, you confirm that you have read, understood, and agreed to be bound by all of these Terms of Use.
+2. Intellectual Property Rights
+3. Use of Services & Tools
+ The results provided by our Subsidy Finder are estimates based on the information you provide and general regulatory criteria. They do 
+ constitute a guarantee of funding or eligibility. Actual subsidy approval is subject to the discretion of the relevant government bodies (e.g., RVO).
+ Reports generated are for informational and internal use purposes. While we strive for alignment with current standards (VSME), we do not guarantee compliance with evolving regulations without professional auditing.
+4. Limitation of Liability
+To the fullest extent permitted by applicable law, Demandio shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from:
+Your access to or use of or inability to access or use the Site;
+Any conduct or content of any third party on the Site;
+Any reliance placed on the completeness, accuracy, or existence of any information or results generated by our tools.
+mt-4 bg-yellow-50 p-4 rounded-lg border border-yellow-100 text-yellow-800 text-sm
+ We do not provide financial or legal advice. You should consult with a qualified professional before making financial decisions based on our tool outputs.
+We care about your data privacy and security. Please review our 
+. By using the Site, you agree to be bound by our Privacy Policy, which is incorporated into these Terms of Use.
+These Terms shall be governed by and defined following the laws of 
+. Demandio and yourself irrevocably consent that the courts of The Netherlands shall have exclusive jurisdiction to resolve any dispute which may arise in connection with these terms.
+In order to resolve a complaint regarding the Site or to receive further information regarding use of the Site, please contact us at:
+bg-white shadow-sm fixed w-full z-50
+flex justify-between h-16 items-center
+flex items-center cursor-pointer
+text-2xl font-bold text-blue-900 flex items-center gap-2
+bg-blue-600 p-1.5 rounded-lg
+hidden md:flex items-center space-x-8
+text-gray-600 hover:text-blue-600 font-medium
+flex items-center gap-1 bg-gray-100 px-3 py-1 rounded-full text-sm font-medium text-gray-700 hover:bg-gray-200 transition
+bg-blue-900 text-white px-5 py-2 rounded-lg hover:bg-blue-800 transition font-medium
+md:hidden flex items-center gap-4
+flex items-center gap-1 bg-gray-100 px-2 py-1 rounded-full text-xs font-bold text-gray-700
+md:hidden bg-white border-t p-4 space-y-4
+block w-full text-left text-gray-600 font-medium
+block text-gray-600 font-medium
+block text-blue-600 font-bold
