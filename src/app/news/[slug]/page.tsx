@@ -142,3 +142,8 @@ export default async function ArticlePage({ params }: Props) {
     </>
   );
 }
+
+export async function generateStaticParams() {
+  const { data } = await supabase.from('articles').select('slug').eq('status', 'published');
+  return (data || []).map((article) => ({ slug: article.slug }));
+}
