@@ -1,9 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <rect width="24" height="24" rx="4" fill="#2563eb"/>
-  <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(3, 3) scale(0.75)">
-    <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/>
-    <circle cx="7" cy="17" r="2"/>
-    <path d="M9 17h6"/>
-    <circle cx="17" cy="17" r="2"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 512 512">
+
+  <defs>
+    <linearGradient id="demandioBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E78FF"/>
+      <stop offset="100%" stop-color="#0B3EA8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- D Shape -->
+  <path fill="url(#demandioBlue)"
+        d="
+        M210 70
+        H330
+        C430 70 500 145 500 256
+        C500 367 430 442 330 442
+        H210
+        C192 442 178 428 178 410
+        C178 392 192 378 210 378
+        H320
+        C388 378 435 331 435 256
+        C435 181 388 134 320 134
+        H210
+        C192 134 178 120 178 102
+        C178 84 192 70 210 70
+        Z"/>
+
+  <!-- Road / Data Lines -->
+  <rect x="25" y="185" width="26" height="26" rx="13" fill="#1E78FF"/>
+
+  <rect x="70" y="180" width="95" height="28" rx="14" fill="#1E78FF"/>
+
+  <rect x="0" y="245" width="90" height="28" rx="14" fill="#20D6B4"/>
+
+  <circle cx="120" cy="259" r="14" fill="#20D6B4"/>
+
+  <rect x="150" y="245" width="60" height="28" rx="14" fill="#25B9F0"/>
+
+  <rect x="25" y="310" width="32" height="26" rx="13" fill="#1657D8"/>
+
+  <rect x="85" y="305" width="90" height="28" rx="14" fill="#25B9F0"/>
+
+  <rect x="70" y="385" width="35" height="26" rx="13" fill="#163FAE"/>
+
+  <!-- Graph -->
+  <polyline
+      points="215,380 290,285 350,310 405,220"
+      fill="none"
+      stroke="#1657D8"
+      stroke-width="16"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+
+  <circle cx="215" cy="380" r="18" fill="#1657D8"/>
+  <circle cx="290" cy="285" r="22" fill="#1657D8"/>
+  <circle cx="350" cy="310" r="22" fill="#1657D8"/>
+  <circle cx="405" cy="220" r="22" fill="#1657D8"/>
+
 </svg>

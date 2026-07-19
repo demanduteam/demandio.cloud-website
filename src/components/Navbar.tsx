@@ -44,9 +44,7 @@ export default function Navbar() {
         <div className="flex justify-between h-16 items-center">
           <div className="flex items-center cursor-pointer" onClick={() => handleLogoClick()}>
             <span className="text-2xl font-bold text-blue-600 flex items-center gap-2 tracking-tight">
-              <div className="bg-blue-600 p-1.5 rounded-lg text-white">
-                <Car className="w-5 h-5" />
-              </div>
+              <img src="/icon.svg" alt="Demandio Logo" className="w-8 h-8" />
               Demandio
             </span>
           </div>

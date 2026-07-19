@@ -32,6 +32,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           <div>
             <div className="flex items-center gap-2 mb-4">
+              <img src="/icon.svg" alt="Demandio Logo" className="w-6 h-6" />
               <span className="text-xl font-bold text-white tracking-tight">Demandio</span>
             </div>
             <p className="text-sm leading-relaxed max-w-xs mb-6">{t.desc}</p>
